@@ -561,7 +561,7 @@
   "home": "https://www.szitu.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "http://www.szitu.edu.cn/",
   "lists": [],
@@ -597,8 +597,8 @@
  "徐州生物工程职业技术学院": {
   "home": "https://www.xzsw.net.cn/",
   "home_failed": false,
-  "last_status": "ok",
-  "discovered": "2026-11-28",
+  "last_status": "warn",
+  "discovered": "2000-01-01",
   "note": "官网已验证",
   "configured_home": "https://www.xzsw.net.cn/",
   "lists": [
@@ -721,8 +721,8 @@
  },
  "江苏安全技术职业学院": {
   "home": "https://www.jscst.edu.cn/",
-  "home_failed": false,
-  "last_status": "ok",
+  "home_failed": true,
+  "last_status": "error",
   "configured_home": "https://www.jscst.edu.cn/",
   "lists": [
    "https://www.jscst.edu.cn/2161/list.htm",
@@ -732,7 +732,7 @@
   "manual_lists": [
    "https://www.jscst.edu.cn/2161/list.htm"
   ],
-  "discovered": "2026-11-28",
+  "discovered": "2000-01-01",
   "note": "官网已验证"
  },
  "江苏旅游职业学院": {
@@ -801,7 +801,7 @@
   "home": "https://www.wxcu.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "https://www.wxcu.edu.cn/",
   "lists": [],
@@ -956,7 +956,7 @@
   "home": "https://www.szetop.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "https://www.szetop.edu.cn/",
   "lists": [],
@@ -1017,7 +1017,7 @@
   "home": "http://www.wsoc.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "http://www.wsoc.edu.cn/",
   "lists": [],
@@ -1040,7 +1040,7 @@
   "home": "https://www.njjku.com/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "https://www.njjku.com/",
   "lists": [],
@@ -1050,7 +1050,7 @@
   "home": "http://www.czjdu.com/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-11-28",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "http://www.czjdu.com/",
   "lists": [],
@@ -1272,9 +1272,9 @@
  },
  "常州信息职业技术大学": {
   "home": "https://www.czit.edu.cn/index.htm",
-  "home_failed": true,
-  "last_status": "warn",
-  "discovered": "2026-11-21",
+  "home_failed": false,
+  "last_status": "ok",
+  "discovered": "2026-11-29",
   "note": "官网已验证",
   "configured_home": "https://www.czit.edu.cn/index.htm",
   "lists": [
