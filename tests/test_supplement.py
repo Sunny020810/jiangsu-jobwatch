@@ -107,3 +107,17 @@ def test_late_batch_does_not_change_today_school_status(repo):
     page = su.read_report(repo)
     assert len(page["items"]) == 1 and not page["local_note"]
     assert today_cn().isoformat() not in su.read_ledger(repo)["days"]
+
+
+def test_collect_schools_added_after_morning_report(repo, monkeypatch):
+    roster = repo / "schools.yaml"
+    data = yaml.safe_load(roster.read_text(encoding="utf-8"))
+    for name in ("新本科甲", "新本科乙"):
+        data["schools"].append({"name": name, "type": "公办本科"})
+    roster.write_text(yaml.safe_dump(data), encoding="utf-8")
+    post(repo, "b", [], {"新本科甲": "warn", "新本科乙": "ok", "乙校": "ok"})
+    su.merge(repo)
+    seen = []
+    monkeypatch.setattr(su, "collect_schools", lambda root, out, names, day: seen.extend(sorted(names)))
+    su.collect(repo, repo / "pending.json")
+    assert set(seen) == {"新本科甲", "丙校"}

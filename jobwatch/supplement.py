@@ -49,6 +49,13 @@ def collect(root, destination):
     health = report["health"]
     prior = read_ledger(root)["days"].get(day, {}).get("schools", {})
     names = {n for n in health["errors"] + health["warnings"] if prior.get(n) != "ok"}
+    if (report.get("monitored") or health["total"]) > health["total"]:
+        # 中途扩展名录时，新院校尚不在凌晨的检查表里。旧日报可由云端保存的站点记录还原。
+        checked = set(health["checked"] if "checked" in health else read_json(root / "state/sites.json"))
+        cfg = yaml.safe_load((root / "config.yaml").read_text(encoding="utf-8"))
+        entries = yaml.safe_load((root / "schools.yaml").read_text(encoding="utf-8"))["schools"]
+        names.update(s["name"] for s in entries if s["type"] in cfg["include_types"]
+                     and s["name"] not in checked and prior.get(s["name"]) != "ok")
     if not names:
         print("当天没有待补查的学校。")
         return

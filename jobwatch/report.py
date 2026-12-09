@@ -216,7 +216,7 @@ def build_html(items, new_ids, health, cfg, today, run_info=None) -> str:
     payload = {
         "updated": f"{datetime.now(CN_TZ):%Y-%m-%d %H:%M}", "today": today.isoformat(), "window": win,
         "items": data,
-        "health": {"total": len(sch), "err": len(err), "warn": len(warn), "errors": err, "warnings": warn,
+        "health": {"total": len(sch), "checked": list(sch), "err": len(err), "warn": len(warn), "errors": err, "warnings": warn,
                    "searchOk": health.search.ok, "searchEmpty": health.search.empty, "searchFailed": health.search.failed,
                    "searchSummary": _search_summary(health.search), "lookupSummary": _search_summary(health.lookup),
                    "portals": len(health.portals),
