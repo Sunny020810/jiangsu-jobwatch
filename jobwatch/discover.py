@@ -8,10 +8,10 @@ from bs4 import BeautifulSoup
 
 from .fetch import Fetcher, FetchError, Page
 from .htmlutil import Link, clean, extract_links, page_title, same_site
-from .match import is_recruit_title
+from .match import COUNSELOR_ROLE, is_recruit_title
 from .search import SearchStatus, not_blacklisted, search
 
-NAV_RE = re.compile(r"人才招聘|招聘信息|招聘公告|人才引进|招贤纳士|诚聘|人事招聘|招聘|人事处|人事部|人力资源|组织人事|教师工作部|人事|师资")
+NAV_RE = re.compile(r"人才招聘|招聘信息|招聘公告|人才引进|招贤纳士|诚聘|人事招聘|招聘|人事处|人事部|人力资源|组织人事|教师工作部|人事|师资|学生工作[部处]|学工部|辅导员选聘")
 NOTICE_RE = re.compile(r"通知公告|公告通知|信息公开|公示公告|通知")
 NAV_EXCLUDE = re.compile(r"就业|招生|学生|校友|毕业|研究生招生|继续教育")
 HOST_EXCLUDE = re.compile(r"^(jy|job|jobs|career|zs|zsb|zsw|zsjy|jiuye|zhaosheng|jyw|jyzx|xsc|alumni)\.")
@@ -59,6 +59,11 @@ def resolve_homepage(fetcher: Fetcher, name: str, aliases: list[str], configured
 
 def _usable_nav(link, home: str) -> bool:
     host = (urlparse(link.url).hostname or "").lower()
+    if same_site(link.url, home) and len(link.title) <= 18 and (
+        re.fullmatch(r"(?:党委)?(?:学生工作部[（(]处[）)]|学生工作[部处]|学工部)|(?:专职)?辅导员(?:招聘|选聘)", link.title)
+        or (host.startswith("xsc.") and re.fullmatch(r"招聘信息|招聘公告|通知公告|人才招聘", link.title))
+    ):
+        return True
     return same_site(link.url, home) and not HOST_EXCLUDE.match(host) and not NAV_EXCLUDE.search(link.title) \
         and len(link.title) <= 12
 
@@ -77,7 +82,8 @@ def find_recruit_lists(fetcher: Fetcher, home: str, home_html: str, max_lists: i
     def read_nav(url):
         pg = fetcher.get(url, referer=home)
         links = extract_links(pg.text, pg.url)
-        score = sum(is_recruit_title(link.title) for link in links)
+        titles = [link.title for link in links if is_recruit_title(link.title)]
+        score = len(titles) + 4 * sum(bool(COUNSELOR_ROLE.search(t)) for t in titles)
         if score:
             scored[pg.url] = max(score, scored.get(pg.url, 0))
             if parsed_pages is not None:

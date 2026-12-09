@@ -7,6 +7,9 @@ import os
 from datetime import date, datetime, timedelta
 from urllib.parse import quote
 
+import yaml
+
+from .match import COUNSELOR_ROLE, counselor_evidence
 from .state import CN_TZ, today_cn
 
 TIER_NAME = {"A": "🔴 重点：金融对口", "B": "🟡 可能符合，建议查看", "C": "⚪ 其他招聘公告（全部列出，防止漏掉）",
@@ -24,6 +27,13 @@ def in_window(item: dict, days: int, today: date) -> bool:
 
 def _sort_key(i):
     return (i.get("pub_date") or i.get("first_seen") or ""), i.get("first_seen", "")
+
+
+def has_counselor_role(item):
+    if "counselor" in item:
+        return item["counselor"]
+    # 旧版的角色标签会把正文中的“思政”“学工”也算进去，用标题和现存岗位表回看。
+    return counselor_evidence(item["title"], (r.get("post", "") for r in item.get("rows", [])))
 
 
 def _row_summary(item: dict, limit=4) -> str:
@@ -55,7 +65,7 @@ def build_markdown(items, new_ids, health, cfg, today, run_info) -> str:
     win = cfg["report_window_days"]
     shown = sorted([i for i in items if in_window(i, win, today)], key=_sort_key, reverse=True)
     new_count = {t: sum(1 for i in items if id(i) in new_ids and i["tier"] == t) for t in "ABCP"}
-    out = [f"# 江苏高职招聘日报（金融专业硕士）",
+    out = [f"# 江苏高校招聘日报（金融硕士及高校辅导员）",
            f"",
            f"更新时间：{datetime.now(CN_TZ):%Y-%m-%d %H:%M}（北京时间）　·　展示近 {win} 天公告　·　🆕 = 本次新发现",
            f"",
@@ -129,8 +139,12 @@ def build_message(items, new_ids, health, repo_url: str, pages_url: str, run_inf
     new = [i for i in items if id(i) in new_ids]
     cnt = {t: sum(1 for i in new if i["tier"] == t) for t in "ABCP"}
     today = today_cn()
-    title = f"江苏高职招聘日报 {today:%m-%d}：重点{cnt['A']} 可能{cnt['B']} 其他{cnt['C']}"
+    title = f"江苏高校招聘日报 {today:%m-%d}：重点{cnt['A']} 可能{cnt['B']} 其他{cnt['C']}"
     lines = [f"**{title}**", ""]
+    counselors = sum(has_counselor_role(i) and i.get("kind") != "招聘进展" and i["tier"] != "P" for i in new)
+    if counselors:
+        label = f"本次新收录高校辅导员招聘 {counselors} 条"
+        lines += [f"[{label}]({pages_url}#counselors)" if pages_url else label, ""]
     errs = sum(1 for h in health.schools.values() if h["status"] == "error")
     if health.schools and errs > len(health.schools) / 2:
         title = "⚠️ " + title
@@ -173,11 +187,23 @@ def build_html(items, new_ids, health, cfg, today, run_info=None) -> str:
     shown = sorted([i for i in items if in_window(i, win, today)], key=_sort_key, reverse=True)
     data = []
     for i in shown:
-        rows = sorted([r for r in i.get("rows", []) if r["tier"] in ("A", "B")], key=lambda r: r["tier"])[:6]
+        recorded_rows = i.get("rows", [])
+        counselor = has_counselor_role(i)
+        roles = [r for r in i.get("roles", []) if r != "辅导员"]
+        employers = []
+        if counselor:
+            roles.append("辅导员")
+            directory = (run_info or {}).get("school_info", {})
+            names = dict.fromkeys(r["school"] for r in recorded_rows if r.get("school") and COUNSELOR_ROLE.search(r.get("post", "")))
+            employers = [directory[n] for n in names if n in directory]
+        rows = sorted((r for r in recorded_rows if r["tier"] in ("A", "B") or COUNSELOR_ROLE.search(r.get("post", ""))),
+                      key=lambda r: (not bool(COUNSELOR_ROLE.search(r.get("post", ""))), r["tier"]))[:6]
         data.append({
             "t": i["tier"], "title": i["title"], "url": i["url"], "school": school_label(i),
             "city": i.get("city", ""), "stype": i.get("stype", ""), "date": i.get("pub_date"),
-            "dl": i.get("deadline"), "new": id(i) in new_ids, "roles": i.get("roles", []),
+            "dl": i.get("deadline"), "new": id(i) in new_ids, "roles": roles,
+            "progress": i.get("kind") == "招聘进展" or i["tier"] == "P",
+            "employers": employers,
             "rows": [{"t": r["tier"], "post": r.get("post", ""), "major": r.get("major", ""),
                       "degree": r.get("degree", ""), "count": r.get("count", ""),
                       "school": r["school"] if r.get("school") and r["school"] != i.get("school") else ""} for r in rows],
@@ -197,6 +223,7 @@ def build_html(items, new_ids, health, cfg, today, run_info=None) -> str:
                    "portalsOk": sum(1 for h in health.portals.values() if h["status"] == "ok")},
     }
     if run_info:
+        payload["monitored"] = run_info.get("monitored_total")
         if "cloud_health" in run_info:
             payload["health"] = run_info["cloud_health"]
         payload["local_note"] = run_info.get("local_note", "")
@@ -209,6 +236,12 @@ def build_html(items, new_ids, health, cfg, today, run_info=None) -> str:
 
 def write_all(root, items, new_ids, health, cfg, run_info):
     today = date.fromisoformat(run_info["report_day"]) if "report_day" in run_info else today_cn()
+    roster = os.path.join(root, "schools.yaml")
+    if os.path.isfile(roster):
+        with open(roster, encoding="utf-8") as f:
+            schools = {s["name"]: {"school": s["name"], "city": s.get("city", ""), "stype": s["type"]}
+                       for s in yaml.safe_load(f)["schools"] if s["type"] in cfg["include_types"]}
+        run_info = {**run_info, "monitored_total": len(schools), "school_info": schools}
     md = build_markdown(items, new_ids, health, cfg, today, run_info)
     with open(os.path.join(root, "REPORT.md"), "w", encoding="utf-8") as f:
         f.write(md)

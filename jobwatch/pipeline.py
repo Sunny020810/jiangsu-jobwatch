@@ -14,9 +14,9 @@ from .attachments import parse_attachment
 from .discover import find_recruit_lists, page_matches, resolve_homepage
 from .fetch import Fetcher, FetchError
 from .htmlutil import ATTACH_EXT, Link, extract_article, extract_deadline, extract_links, same_site
-from .match import MULTI_UNIT, VOCATIONAL_HINT, analyze, find_schools, is_recruit_title
+from .match import COUNSELOR_ROLE, MULTI_UNIT, VOCATIONAL_HINT, analyze, find_schools, is_recruit_title
 from .search import SearchStatus, not_blacklisted, search
-from .state import State, today_cn
+from .state import State, norm_url, today_cn
 
 JS_CITIES = "南京|苏州|无锡|常州|镇江|扬州|泰州|南通|盐城|淮安|连云港|宿迁|徐州|江苏|昆山|江阴|张家港|常熟|太仓|宜兴|溧阳|句容"
 
@@ -147,8 +147,8 @@ class Runner:
             return True
         if strict_school:
             return False
-        return bool(VOCATIONAL_HINT.search(title) and re.search(JS_CITIES, title)) or \
-            bool(MULTI_UNIT.search(title) and re.search(JS_CITIES, title))
+        return bool(re.search(JS_CITIES, title) and
+                    (VOCATIONAL_HINT.search(title) or MULTI_UNIT.search(title) or COUNSELOR_ROLE.search(title)))
 
     def crawl_portal(self, p: dict) -> list[Candidate]:
         name = p["name"]
@@ -234,9 +234,8 @@ class Runner:
                 for link in links:
                     text = link.title + link.context
                     if school:
-                        if is_recruit_title(link.title) and any(
-                            name in text for name in [school["name"], *(school.get("aliases") or [])]
-                        ):
+                        matched = find_schools(link.title, self.schools) or find_schools(text, self.schools)
+                        if is_recruit_title(link.title) and school["name"] in matched:
                             cands.append(Candidate(link, "搜索补漏", school=school["name"]))
                     elif self._portal_keep(link.title, strict_school=False) or (
                         is_recruit_title(link.title) and find_schools(text, self.schools)
@@ -311,14 +310,17 @@ class Runner:
         school = c.school or (best[0].school if best else (v.schools[0] if v.schools else ""))
         info = self.school_map.get(school, {})
         deadline = extract_deadline(text[:6000], pub, self.today)
+        rows = v.rows
+        if len(rows) > 30 and "辅导员" in v.roles:
+            rows = sorted(rows, key=lambda row: not bool(COUNSELOR_ROLE.search(row.post)))
         item = {
             "title": title, "url": link.url, "source": c.source, "school": school,
             "city": info.get("city", ""), "stype": info.get("type", ""),
             "deadline": deadline.isoformat() if deadline else None,
             "schools": v.schools, "pub_date": pub.isoformat() if pub else None,
             "first_seen": self.today.isoformat(), "tier": v.tier, "kind": v.kind,
-            "reasons": v.reasons, "roles": v.roles, "snippets": v.snippets,
-            "rows": [r.__dict__ for r in v.rows[:30]], "needs_manual": v.needs_manual,
+            "reasons": v.reasons, "roles": v.roles, "counselor": "辅导员" in v.roles, "snippets": v.snippets,
+            "rows": [r.__dict__ for r in rows[:30]], "needs_manual": v.needs_manual,
         }
         self.state.mark_seen(link.url, title, v.tier)
         is_new = self.state.add_item(item)
@@ -329,6 +331,10 @@ class Runner:
         schools = [s for s in self.schools if (school_names is None or s["name"] in school_names)
                    and (not only_school or only_school in s["name"])]
         school_only = bool(only_school) or school_names is not None
+        if not school_only and "公办本科" in self.cfg["include_types"] and not self.state.meta.get("undergrad_scope"):
+            # 上一版本曾把已打开的普通本科汇总公告记为 drop；允许对仍出现在列表里的公告重新判断。
+            self.state.seen = {k: v for k, v in self.state.seen.items() if v.get("tier") != "drop"}
+            self.state.meta["undergrad_scope"] = True
         cands: list[Candidate] = []
         portals = [] if school_only else self.cfg.get("portals", [])
         start = monotonic()
@@ -357,7 +363,11 @@ class Runner:
         uniq: dict[str, Candidate] = {}
         for c in cands:
             if self.state.is_seen(c.link.url):
-                continue
+                prior = self.state.seen[norm_url(c.link.url)]
+                stype = self.school_map.get(c.school, {}).get("type")
+                if (self.state.meta.get("undergrad_scope") or prior.get("tier") != "drop"
+                        or stype not in ("公办本科", "民办本科", "中外合作本科")):
+                    continue
             prev = uniq.get(c.link.url)
             if prev is None or (c.school and not prev.school):
                 uniq[c.link.url] = c

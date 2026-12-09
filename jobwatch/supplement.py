@@ -52,6 +52,10 @@ def collect(root, destination):
     if not names:
         print("当天没有待补查的学校。")
         return
+    collect_schools(root, destination, names, day)
+
+
+def collect_schools(root, destination, names, day):
     cfg = yaml.safe_load((root / "config.yaml").read_text(encoding="utf-8"))
     schools = yaml.safe_load((root / "schools.yaml").read_text(encoding="utf-8"))["schools"]
     state = State(str(root))

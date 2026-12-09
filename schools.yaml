@@ -1,4 +1,4 @@
-# 江苏省高职院校名单（专科 91 所 + 职业本科 6 所）
+# 江苏省普通高校：91 所专科，6 所职业本科，78 所其他本科。
 # 来源：教育部全国高等学校名单（2026 版，经大学生必备网整理）及江苏省政府升格通知。
 #
 # 学校官网对照：江苏省教育厅《江苏省普通高等学校名单》
@@ -121,3 +121,83 @@ schools:
   - {name: 无锡职业技术大学, city: 无锡, type: 职业本科, homepage: "https://www.wxit.edu.cn/", aliases: [无锡职业技术学院], recruit_pages: ["https://www.wxit.edu.cn/index/rczp.htm"]}
   - {name: 江苏建筑职业技术大学, city: 徐州, type: 职业本科, homepage: "https://www.jsjzi.edu.cn/", aliases: [江苏建筑职业技术学院], recruit_pages: ["https://rsc.jsviat.edu.cn/1421/list.htm"]}
   - {name: 常州信息职业技术大学, city: 常州, type: 职业本科, homepage: "https://www.czit.edu.cn/index.htm", aliases: [常州信息职业技术学院]}
+
+  # 普通本科（含独立学院及中外合作办学），按省教育厅名录的城市和办学性质排列。
+  - {name: 南京大学, city: 南京, type: 公办本科, homepage: "https://www.nju.edu.cn/", recruit_pages: ["https://rczp.nju.edu.cn/"]}
+  - {name: 东南大学, city: 南京, type: 公办本科, homepage: "https://www.seu.edu.cn/", recruit_pages: ["https://rsc.seu.edu.cn/54532/list.htm"]}
+  - {name: 南京航空航天大学, city: 南京, type: 公办本科, homepage: "https://www.nuaa.edu.cn/"}
+  - {name: 南京理工大学, city: 南京, type: 公办本科, homepage: "https://www.njust.edu.cn/"}
+  - {name: 河海大学, city: 南京, type: 公办本科, homepage: "https://www.hhu.edu.cn/"}
+  - {name: 南京农业大学, city: 南京, type: 公办本科, homepage: "https://www.njau.edu.cn/"}
+  - {name: 中国药科大学, city: 南京, type: 公办本科, homepage: "https://www.cpu.edu.cn/"}
+  - {name: 南京警察学院, city: 南京, type: 公办本科, homepage: "https://www.njpu.edu.cn/"}
+  - {name: 南京邮电大学, city: 南京, type: 公办本科, homepage: "https://www.njupt.edu.cn/"}
+  - {name: 南京林业大学, city: 南京, type: 公办本科, homepage: "https://www.njfu.edu.cn/"}
+  - {name: 南京信息工程大学, city: 南京, type: 公办本科, homepage: "https://www.nuist.edu.cn/"}
+  - {name: 南京工业大学, city: 南京, type: 公办本科, homepage: "https://www.njtech.edu.cn/"}
+  - {name: 南京师范大学, city: 南京, type: 公办本科, homepage: "https://www.njnu.edu.cn/"}
+  - {name: 南京财经大学, city: 南京, type: 公办本科, homepage: "https://www.nufe.edu.cn/", recruit_pages: ["https://rsc.nufe.edu.cn/zpxx.htm"]}
+  - {name: 南京医科大学, city: 南京, type: 公办本科, homepage: "https://www.njmu.edu.cn/"}
+  - {name: 南京中医药大学, city: 南京, type: 公办本科, homepage: "https://www.njucm.edu.cn/"}
+  - {name: 南京审计大学, city: 南京, type: 公办本科, homepage: "https://www.nau.edu.cn/"}
+  - {name: 南京体育学院, city: 南京, type: 公办本科, homepage: "https://www.nipes.cn/"}
+  - {name: 南京艺术学院, city: 南京, type: 公办本科, homepage: "https://www.nua.edu.cn/"}
+  - {name: 南京工程学院, city: 南京, type: 公办本科, homepage: "https://www.njit.edu.cn/"}
+  - {name: 江苏警官学院, city: 南京, type: 公办本科, homepage: "https://www.jspi.cn/"}
+  - {name: 江苏第二师范学院, city: 南京, type: 公办本科, homepage: "https://www.jssnu.edu.cn/"}
+  - {name: 南京特殊教育师范学院, city: 南京, type: 公办本科, homepage: "https://www.njts.edu.cn/"}
+  - {name: 南京晓庄学院, city: 南京, type: 公办本科, homepage: "https://www.njxzc.edu.cn/"}
+  - {name: 金陵科技学院, city: 南京, type: 公办本科, homepage: "https://www.jit.edu.cn/"}
+  - {name: 三江学院, city: 南京, type: 民办本科, homepage: "https://www.sju.edu.cn/"}
+  - {name: 南京传媒学院, city: 南京, type: 民办本科, homepage: "https://www.cucn.edu.cn/"}
+  - {name: 南京大学金陵学院, city: 南京, type: 民办本科, homepage: "https://cms.nju.edu.cn/njdx/front/s222/"}
+  - {name: 东南大学成贤学院, city: 南京, type: 民办本科, homepage: "https://cxxy.seu.edu.cn/"}
+  - {name: 南京航空航天大学金城学院, city: 南京, type: 民办本科, homepage: "https://nhjcxy.edu.cn/"}
+  - {name: 南京理工大学紫金学院, city: 南京, type: 民办本科, homepage: "https://zj.njust.edu.cn/"}
+  - {name: 南京工业大学浦江学院, city: 南京, type: 民办本科, homepage: "https://www.njpji.cn/"}
+  - {name: 南京审计大学金审学院, city: 南京, type: 民办本科, homepage: "https://www.naujsc.edu.cn/"}
+  - {name: 南京财经大学红山学院, city: 南京, type: 民办本科, homepage: "https://hs.nufe.edu.cn/"}
+  - {name: 苏州科技大学天平学院, city: 南京, type: 民办本科, homepage: "https://tpxy.usts.edu.cn/"}
+  - {name: 江南大学, city: 无锡, type: 公办本科, homepage: "https://www.jiangnan.edu.cn/", recruit_pages: ["https://renshi.jiangnan.edu.cn/rczp.htm"]}
+  - {name: 无锡学院, city: 无锡, type: 公办本科, homepage: "https://www.cwxu.edu.cn/"}
+  - {name: 无锡太湖学院, city: 无锡, type: 民办本科, homepage: "https://www.wxu.edu.cn/"}
+  - {name: 中国矿业大学, city: 徐州, type: 公办本科, homepage: "https://www.cumt.edu.cn/", recruit_pages: ["https://hr.cumt.edu.cn/zpxx/qtryzp.htm"]}
+  - {name: 江苏师范大学, city: 徐州, type: 公办本科, homepage: "https://www.jsnu.edu.cn/"}
+  - {name: 徐州医科大学, city: 徐州, type: 公办本科, homepage: "https://www.xzhmu.edu.cn/"}
+  - {name: 徐州工程学院, city: 徐州, type: 公办本科, homepage: "https://www.xzit.edu.cn/"}
+  - {name: 中国矿业大学徐海学院, city: 徐州, type: 民办本科, homepage: "https://xhxy.cumt.edu.cn/"}
+  - {name: 江苏师范大学科文学院, city: 徐州, type: 民办本科, homepage: "https://kwxy.jsnu.edu.cn/"}
+  - {name: 江苏理工学院, city: 常州, type: 公办本科, homepage: "https://www.jstu.edu.cn/"}
+  - {name: 常州大学, city: 常州, type: 公办本科, homepage: "https://www.cczu.edu.cn/"}
+  - {name: 常州工学院, city: 常州, type: 公办本科, homepage: "https://www.czu.cn/"}
+  - {name: 苏州大学, city: 苏州, type: 公办本科, homepage: "https://www.suda.edu.cn/", recruit_pages: ["https://rsc.suda.edu.cn/27048/listm.htm"]}
+  - {name: 苏州科技大学, city: 苏州, type: 公办本科, homepage: "https://www.usts.edu.cn/"}
+  - {name: 苏州工学院, city: 苏州, type: 公办本科, homepage: "https://www.szut.edu.cn/"}
+  - {name: 苏州城市学院, city: 苏州, type: 公办本科, homepage: "https://www.szcu.edu.cn/"}
+  - {name: 西交利物浦大学, city: 苏州, type: 中外合作本科, homepage: "https://www.xjtlu.edu.cn/"}
+  - {name: 昆山杜克大学, city: 苏州, type: 中外合作本科, homepage: "https://dukekunshan.edu.cn/"}
+  - {name: 苏州大学应用技术学院, city: 苏州, type: 民办本科, homepage: "https://tec.suda.edu.cn/"}
+  - {name: 江苏科技大学苏州理工学院, city: 苏州, type: 民办本科, homepage: "https://justsit.edu.cn/"}
+  - {name: 南通大学, city: 南通, type: 公办本科, homepage: "https://www.ntu.edu.cn/"}
+  - {name: 南通理工学院, city: 南通, type: 民办本科, homepage: "https://www.ntit.edu.cn/"}
+  - {name: 南通大学杏林学院, city: 南通, type: 民办本科, homepage: "https://xlxy.ntu.edu.cn/"}
+  - {name: 江苏海洋大学, city: 连云港, type: 公办本科, homepage: "https://www.jou.edu.cn/"}
+  - {name: 连云港师范学院, city: 连云港, type: 公办本科, homepage: "https://lygsf.edu.cn/"}
+  - {name: 南京医科大学康达学院, city: 连云港, type: 民办本科, homepage: "https://kdc.njmu.edu.cn/"}
+  - {name: 淮安大学, city: 淮安, type: 公办本科, homepage: "https://www.hau.edu.cn/"}
+  - {name: 淮阴师范学院, city: 淮安, type: 公办本科, homepage: "https://www.hytc.edu.cn/"}
+  - {name: 盐城工学院, city: 盐城, type: 公办本科, homepage: "https://www.ycit.edu.cn/"}
+  - {name: 盐城师范学院, city: 盐城, type: 公办本科, homepage: "https://www.yctu.edu.cn/"}
+  - {name: 扬州大学, city: 扬州, type: 公办本科, homepage: "https://www.yzu.edu.cn/"}
+  - {name: 扬州大学广陵学院, city: 扬州, type: 民办本科, homepage: "https://glxy.yzu.edu.cn/"}
+  - {name: 南京邮电大学通达学院, city: 扬州, type: 民办本科, homepage: "https://www.nytdc.edu.cn/"}
+  - {name: 江苏大学, city: 镇江, type: 公办本科, homepage: "https://www.ujs.edu.cn/", recruit_pages: ["https://www.ujs.edu.cn/jyjx/rczp.htm"]}
+  - {name: 江苏科技大学, city: 镇江, type: 公办本科, homepage: "https://www.just.edu.cn/"}
+  - {name: 南京师范大学中北学院, city: 镇江, type: 民办本科, homepage: "https://www.nnudy.edu.cn/", recruit_pages: ["https://zzrsc.nnudy.edu.cn/c232/index.html"]}
+  - {name: 江苏大学京江学院, city: 镇江, type: 民办本科, homepage: "https://jjxy.ujs.edu.cn/"}
+  - {name: 泰州学院, city: 泰州, type: 公办本科, homepage: "https://www.tzu.edu.cn/"}
+  - {name: 南京中医药大学翰林学院, city: 泰州, type: 民办本科, homepage: "https://www.hlxy.edu.cn/"}
+  - {name: 南京理工大学泰州科技学院, city: 泰州, type: 民办本科, homepage: "https://www.nustti.edu.cn/"}
+  - {name: 南京师范大学泰州学院, city: 泰州, type: 民办本科, homepage: "https://www.nnutc.edu.cn/"}
+  - {name: 常州大学怀德学院, city: 泰州, type: 民办本科, homepage: "https://hdc.cczu.edu.cn/"}
+  - {name: 宿迁学院, city: 宿迁, type: 公办本科, homepage: "https://www.squ.edu.cn/"}

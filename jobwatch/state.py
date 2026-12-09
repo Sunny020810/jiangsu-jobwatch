@@ -83,6 +83,10 @@ class State:
         with self.lock:
             prev = self.title_index.get(key)
             if prev:
+                if item.get("counselor"):
+                    prev["counselor"] = True
+                    if "辅导员" not in prev.setdefault("roles", []):
+                        prev["roles"].append("辅导员")
                 if item["url"] not in prev.setdefault("alt_urls", []) and item["url"] != prev["url"]:
                     prev["alt_urls"].append(item["url"])
                 # 新来源分析得更好（比如读到了附件）就用更高的级别

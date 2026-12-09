@@ -10,14 +10,18 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 TITLE_RECRUIT = re.compile(
-    r"招聘|引进|招贤|诚聘|聘用|招录|选聘|聘请|聘任|编外|辅导员|师资|人才需求|高层次人才|紧缺人才|招考|岗位需求|人员需求")
+    r"招聘|引进|招贤|诚聘|聘用|招录|选聘|选调|遴选|聘请|聘任|编外|师资|人才需求|高层次人才|紧缺人才|招考|岗位需求|人员需求")
 TITLE_EXCLUDE = re.compile(
     r"招生|招标|中标|采购|比选|询价|成交|竞价|谈判|磋商|供应商|双选会|宣讲会|招聘会|专场招聘|企业招聘|"
-    r"实习生|勤工|志愿者招募|学生.*招聘|招聘.*学生|校友|就业信息|就业推荐")
+    r"实习生|勤工|志愿者招募|校友|就业信息|就业推荐")
+STUDENT_RECRUIT = re.compile(r"学生.*招聘|招聘.*学生")
+COUNSELOR_ROLE = re.compile(r"辅导员|学生(?:工作|事务|管理|思想政治教育)岗|学工岗")
+COUNSELOR_HIRING = re.compile(r"(?:招聘|选聘|招录|遴选|选调|诚聘|岗位名称)[：:\s]*(?:若干名|\d+名)?(?:专职|兼职|一线|专任)?辅导员")
 TITLE_PROCESS = re.compile(
-    r"公示|名单|成绩|面试|笔试|考察|体检|拟聘|拟录|资格复审|资格审查|递补|取消|核减|准考证|考试安排|结果|开考比例|放弃")
+    r"公示|名单|成绩|面试|笔试|考察|考核(?:事宜|安排|通知|公告)|体检|拟聘|拟录|资格复审|资格审查|递补|取消|核减|准考证|考试安排|结果|开考比例|放弃")
 MULTI_UNIT = re.compile(r"统一公开招聘|统一招聘|所属事业单位|部分事业单位|事业单位公开招聘|事业单位统一")
 VOCATIONAL_HINT = re.compile(r"职业|高职|专科|职院|职业大学|职业技术大学")
 
@@ -54,22 +58,44 @@ class Verdict:
 
 
 def is_recruit_title(title: str) -> bool:
-    return bool(TITLE_RECRUIT.search(title)) and not TITLE_EXCLUDE.search(title)
+    counselor = COUNSELOR_ROLE.search(title)
+    if TITLE_EXCLUDE.search(title) or (STUDENT_RECRUIT.search(title) and not counselor):
+        return False
+    return bool(TITLE_RECRUIT.search(title) or
+                (counselor and re.search(r"笔试|面试|拟聘|资格复审|报名公告|补录", title)))
 
 
 def is_process_title(title: str) -> bool:
     return bool(TITLE_PROCESS.search(title))
 
 
+def counselor_evidence(title, posts, text="", keywords=()):
+    if not is_recruit_title(title):
+        return False
+    if COUNSELOR_ROLE.search(title) or _has(title, keywords):
+        return True
+    # 人事制度和栏目导航也可能引用“招聘辅导员”，岗位表或正文证据需要来自具体招聘公告。
+    if not re.search(r"招聘|选聘|招录|选调|遴选|诚聘|人才引进|岗位需求|人员需求|招贤", title):
+        return False
+    return any(COUNSELOR_ROLE.search(post) or _has(post, keywords) for post in posts) or bool(COUNSELOR_HIRING.search(text))
+
+
+@lru_cache(maxsize=8)
+def _school_pattern(pairs):
+    owners = dict(pairs)
+    pattern = "|".join(re.escape(n) for n in sorted(owners, key=len, reverse=True))
+    return re.compile(pattern or r"(?!)"), owners
+
+
+def school_mentions(compact, schools):
+    pairs = tuple((n, s["name"]) for s in schools for n in (s["name"], *(s.get("aliases") or [])) if n)
+    pattern, owners = _school_pattern(pairs)
+    return [(m.start(), owners[m.group()]) for m in pattern.finditer(compact)]
+
+
 def find_schools(text: str, schools: list[dict]) -> list[str]:
-    text = re.sub(r"\s+", "", text)  # 表格折行会把校名拆开
-    found = []
-    for s in schools:
-        for n in [s["name"], *(s.get("aliases") or [])]:
-            if n and n in text:
-                found.append(s["name"])
-                break
-    return found
+    # 优先完整校名，避免把“苏州大学应用技术学院”归给“苏州大学”。
+    return list(dict.fromkeys(name for _, name in school_mentions(re.sub(r"\s+", "", text), schools)))
 
 
 def degree_ok(s: str) -> bool:
@@ -94,7 +120,8 @@ def _open_major(major: str) -> bool:
 def _header_index(rows: list[list[str]]) -> int | None:
     for i, r in enumerate(rows[:6]):
         joined = "".join(r)
-        if any(h in joined for h in MAJOR_HDR) and (any(h in joined for h in DEGREE_HDR) or any(h in joined for h in POST_HDR)):
+        if (any(h in joined for h in MAJOR_HDR) and any(h in joined for h in DEGREE_HDR + POST_HDR)
+                or any(h in joined for h in POST_HDR) and any(h in joined for h in DEGREE_HDR + UNIT_HDR + COUNT_HDR)):
             return i
     return None
 
@@ -126,7 +153,7 @@ def analyze_tables(tables, schools, cfg, multi_unit: bool, default_school: str =
             if not row_text.strip():
                 continue
             school = ""
-            found = find_schools(row_text, schools)
+            found = find_schools(_pick(hdr, row, UNIT_HDR) or row_text, schools)
             if found:
                 school = found[0]
             elif multi_unit:
@@ -150,7 +177,7 @@ def analyze_tables(tables, schools, cfg, multi_unit: bool, default_school: str =
                 tier, reason = "B", f"备注/其他条件提到「{_has(row_text, strong)[0]}」"
             if tier:
                 hits.append(RowHit(tier, school, post, major[:80], degree[:40], count, reason))
-            elif multi_unit:  # 统一招聘里的其他高职岗位也记下来，保证这所学校的招聘不漏
+            elif multi_unit or COUNSELOR_ROLE.search(post):
                 hits.append(RowHit("C", school, post, major[:80], degree[:40], count, ""))
     return hits
 
@@ -164,24 +191,19 @@ def analyze_windows(compact: str, schools, cfg, multi_unit: bool, default_school
     strong, weak = cfg["finance_strong"], cfg["finance_weak"]
     hits = []
     if multi_unit:
-        for s in schools:
-            for n in [s["name"], *(s.get("aliases") or [])]:
-                start = 0
-                while n and (i := compact.find(n, start)) >= 0:
-                    start = i + len(n)
-                    win = compact[i: i + 160]
-                    nxt = [compact.find(o["name"], i + len(n)) for o in schools]
-                    nxt = [x for x in nxt if x > 0]
-                    if nxt:
-                        win = compact[i: min(i + 160, min(nxt))]
-                    s_hit, w_hit = _has(win, strong), _has(win, weak)
-                    ok = degree_ok(win)
-                    if s_hit and ok:
-                        hits.append(RowHit("A", s["name"], "", win[:80], "", "", f"附近文字含「{s_hit[0]}」（PDF 近似识别，请核对）"))
-                    elif (s_hit or w_hit or "不限" in win) and ok:
-                        hits.append(RowHit("B", s["name"], "", win[:80], "", "", "附近文字可能相关（PDF 近似识别，请核对）"))
-                    else:
-                        hits.append(RowHit("C", s["name"], "", win[:80], "", "", ""))
+        mentions = school_mentions(compact, schools)
+        for (i, name), end in zip(mentions, [p for p, _ in mentions[1:]] + [len(compact)]):
+            win = compact[i:min(end, i + 160)]
+            s_hit, w_hit = _has(win, strong), _has(win, weak)
+            ok = degree_ok(win)
+            role = COUNSELOR_ROLE.search(win)
+            post = role.group() if role else ""
+            if s_hit and ok:
+                hits.append(RowHit("A", name, post, win[:80], "", "", f"附近文字含「{s_hit[0]}」（PDF 近似识别，请核对）"))
+            elif (s_hit or w_hit or "不限" in win) and ok:
+                hits.append(RowHit("B", name, post, win[:80], "", "", "附近文字可能相关（PDF 近似识别，请核对）"))
+            else:
+                hits.append(RowHit("C", name, post, win[:80], "", "", ""))
     return hits
 
 
@@ -201,7 +223,10 @@ def analyze(title: str, text: str, tables, attach_notes: list[str], image_count:
         v.schools = sorted({r.school for r in v.rows if r.school} | set(find_schools(title, schools)))
 
     for role, kws in cfg["role_keywords"].items():
-        if kws and _has(full, kws):
+        if role == "辅导员":
+            if counselor_evidence(title, (r.post for r in v.rows), "" if multi else text, kws):
+                v.roles.append(role)
+        elif kws and _has(full, kws):
             v.roles.append(role)
 
     strong, weak = cfg["finance_strong"], cfg["finance_weak"]

@@ -1,4 +1,4 @@
-name: 每日抓取江苏高职招聘
+name: 每日抓取江苏高校招聘
 
 on:
   schedule:
