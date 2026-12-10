@@ -13628,7 +13628,11 @@
     "reason": "相近专业「经济」"
    }
   ],
-  "needs_manual": false
+  "needs_manual": false,
+  "alt_urls": [
+   "https://hrss.wuxi.gov.cn/doc/2026/11/09/4855322.shtml",
+   "http://hrss.wuxi.gov.cn/doc/2026/11/09/4855322.shtml"
+  ]
  },
  {
   "title": "校内中层干部任免、人员招聘信息",
@@ -19326,7 +19330,10 @@
   "counselor": false,
   "snippets": [],
   "rows": [],
-  "needs_manual": false
+  "needs_manual": false,
+  "alt_urls": [
+   "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/08b6f6ec-aaf2-4d81-bca0-e8831b6af09e.html"
+  ]
  },
  {
   "title": "岗位聘用办法-淮安大学 信息公开网",
@@ -20777,6 +20784,3711 @@
   ],
   "counselor": false,
   "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏财经职业技术学院2026年公开招聘合同制专业技术岗位人员部分岗位取消的公告",
+  "url": "https://rsc.jscj.edu.cn/2026/1210/c1968a89112/page.htm",
+  "source": "官网·江苏财经职业技术学院",
+  "school": "江苏财经职业技术学院",
+  "city": "淮安",
+  "stype": "公办专科",
+  "deadline": "2026-12-09",
+  "schools": [
+   "江苏财经职业技术学院"
+  ],
+  "pub_date": "2026-11-20",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "提到相近专业「统计」"
+  ],
+  "roles": [
+   "专任教师"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "2026-12-10 常州纺织服装职业技术学院2026年长期公开招聘工作人员拟聘用人员名单公示（第1批）",
+  "url": "https://www.cztgi.edu.cn/2026/1210/c899a91710/page.htm",
+  "source": "官网·常州纺织服装职业技术学院",
+  "school": "常州纺织服装职业技术学院",
+  "city": "常州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "常州纺织服装职业技术学院"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "提到相近专业「财经」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "关于第五轮岗位聘任专业技术岗拟聘任名单的公示",
+  "url": "https://rsszc.siit.edu.cn/2026/1210/c1234a121982/page.htm",
+  "source": "官网·苏州工业职业技术学院",
+  "school": "苏州工业职业技术学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "苏州工业职业技术学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "全国总决赛银牌！我校学子在2026金砖国家技能发展与技术创新大赛之第五届跨境电子商务技能及数据分析赛项全国总决赛中创佳绩 2026.10.20 10月18日，2026“ 一带一路”暨金砖国家技能发展与技术创新大赛之第五届跨境电子商务技能及数据分析赛项全国总决赛在贵州电子商务职业技术学院落下帷幕。我校商务管理学院跨境252班马心怡、张苡蓁两位同学，凭借扎实的专业功底、默契的团队协作与稳定的现场发挥，一路突围晋级，最终斩获大赛二等奖（银牌），我校同时获评大赛优秀组织单位。本次大赛历经初赛、复赛层层遴选，共有来自全国各地的76支队伍成功晋级总决赛。备赛阶段，商务管理学院高度重视、周密部署、精心组织。在跨境电商专业陈寅磊、徐芃...",
+  "url": "https://www.siso.edu.cn/info/1021/10576.htm",
+  "source": "官网·苏州工业园区服务外包职业学院",
+  "school": "苏州工业园区服务外包职业学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "苏州工业园区服务外包职业学院"
+  ],
+  "pub_date": "2026-10-20",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "教务处 聚力迎评促建 深化教学改革，我校举办2026年“说专业·说课程”系列比赛 为全面迎接办学能力评价，进一步深化教育教学改革，提升专业建设与课程建设水平，我校于12月2日、12月4日举办了2026年“说专业·说课程”系列比赛。本次比赛以“迎评促建、聚焦内涵、提质增效”为主题，分为“说专业”与“说课程”两个赛项，共有25名专业负责人参加了说专业比赛，47名教师参加了说课比赛。在“说专业”赛项中，各专业负责人围绕专业定位、人才培养目标、课程体系构建、师资队伍建设、产教融合及质量保障等方面进行系统阐述，全面展示了各专业对接产业需求、服务区域发展的建设思路与成效...",
+  "url": "https://www.siso.edu.cn/info/1021/10823.htm",
+  "source": "官网·苏州工业园区服务外包职业学院",
+  "school": "苏州工业园区服务外包职业学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "苏州工业园区服务外包职业学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学全球人文研究院2027年度准聘长聘岗位（事业编制）招聘公告 Tenure-Track/Tenured Faculty Positions in Institute of Global Humanities,Nanjing University,2027",
+  "url": "https://rczp.nju.edu.cn//zrjs/zrjsgwlb/20261210/i433687.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-12-31",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "燃情湾区 逐梦赛场 在湾区高水平赛事舞台上展现了明达学子的青春风采与竞技实力，充分展现新时代青年昂扬向上的体育风貌，认真遴选队员、组建代表队。 查看详情",
+  "url": "https://www.mdut.cn/xxyw/webinfo/2026/12/1798663919083600.htm",
+  "source": "官网·明达职业技术学院",
+  "school": "明达职业技术学院",
+  "city": "盐城",
+  "stype": "民办专科",
+  "deadline": null,
+  "schools": [
+   "明达职业技术学院"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州健雄职业技术学院2027年工会会员生日蛋糕福利遴选公告",
+  "url": "https://www.csit.edu.cn/2026/1117/c18a56382/page.htm",
+  "source": "官网·苏州健雄职业技术学院",
+  "school": "苏州健雄职业技术学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": "2026-11-30",
+  "schools": [
+   "苏州健雄职业技术学院"
+  ],
+  "pub_date": "2026-11-17",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJGC20260824医学院特任副研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433637.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJ202606451艺术学院特任副研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433634.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "统群处（工会） 我校四项案例入选2026年苏州工业园区职业院校“访问工程师”解决企业生产问题典型案例 12月7日，新时代苏州工业园区产业工人队伍建设改革联席会印发《关于公布2026年苏州工业园区职业院校“访问工程师”解决企业生产问题典型案例的通知》，公布本年度入选的8个典型案例。经园区各职业院校申报、园区技能人才培育产教联盟组织专家遴选、社会公示等环节，我校生物科技学院张鹤耀、席晶晶与信息工程学院刘小芬、智能管理学院刘辉4位老师申报的案例入选，占本次入选案例总数的一半。四项案例均为我校教师驻企一线攻关的真实成果。张鹤耀老师入驻优环（苏州）生物医药科技有限公司，围绕环状RNA制备...",
+  "url": "https://www.siso.edu.cn/info/1021/10824.htm",
+  "source": "官网·苏州工业园区服务外包职业学院",
+  "school": "苏州工业园区服务外包职业学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "苏州工业园区服务外包职业学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州健雄职业技术学院2027年工会会员法定节日福利遴选公告",
+  "url": "https://www.csit.edu.cn/2026/1117/c18a56381/page.htm",
+  "source": "官网·苏州健雄职业技术学院",
+  "school": "苏州健雄职业技术学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": "2026-11-30",
+  "schools": [
+   "苏州健雄职业技术学院"
+  ],
+  "pub_date": "2026-11-17",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJ20260448生命科学学院博士后",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261209/i433610.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJGC20260827医学院特任研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433636.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告XZ2026-449科研设施共享中心内勤",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261210/i433682.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJ20260643艺术学院特任副研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433635.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJ20260644艺术学院特任副研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433633.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告SZXZ2026-099前沿科学学院办公室文员",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261210/i433625.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "有专业不限的岗位"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "招聘要求 学历要求：专科及以上 所需专业：专业不限 1.专科及以上学历学位，专业不限，熟练使用基础办公软件"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJGC20260823医学院特任助理研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261210/i433638.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-09",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「统计」"
+  ],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告SZXZ2026-103集成电路学院会计人员",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261210/i433623.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告XZ2026-448电子科学与工程学院助理",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261210/i433643.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学关于物理学院招聘特任研究系列岗位人选的公示",
+  "url": "https://rczp.nju.edu.cn//sy/gggs/zpgs/20261210/i433706.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告XZ2026-450科研设施共享中心内勤",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261210/i433680.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京财经大学艺术教育中心公开招聘教师公示 2026-04-22",
+  "url": "http://xxgk.nufe.edu.cn/info/1410/3004.htm",
+  "source": "官网·南京财经大学",
+  "school": "南京财经大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京财经大学"
+  ],
+  "pub_date": "2026-11-25",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "提到相近专业「财经」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京财经大学艺术教育中心公开招聘教师体... 2026-03-27",
+  "url": "http://xxgk.nufe.edu.cn/info/1410/3002.htm",
+  "source": "官网·南京财经大学",
+  "school": "南京财经大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京财经大学"
+  ],
+  "pub_date": "2026-11-25",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京财经大学2026年公开招聘教学科研岗公... 2026-04-16",
+  "url": "http://xxgk.nufe.edu.cn/info/1410/3003.htm",
+  "source": "官网·南京财经大学",
+  "school": "南京财经大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-04-16",
+  "schools": [
+   "南京财经大学"
+  ],
+  "pub_date": "2026-11-25",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「应用经济学」但仅招博士",
+   "专业含「金融」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [
+   "01 经济学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 2 不设 理论经济学、政治经济学、应用经济学、数量经济学、农林经济管理、管理科学与工程、数字经济、经济思想史、西方经济学、世界经济、人口资源与环境经济学、国民经济学、区域经济学、财政学、金融学、产业经济学、国际贸易学、劳动经济学、环境科学与工程、统",
+   "02 经济学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 1 不设 理论经济学、政治经济学、应用经济学、数量经济学、农林经济管理、管理科学与工程、数字经济、经济思想史、西方经济学、世界经济、人口资源与环境经济学、国民经济学、区域经济学、财政学、金融学、产业经济学、国际贸易学、劳动经济学、环境科学与工程、统",
+   "03 财政与税务学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 1 不设 财政学(含税收学)、应用经济学、数量经济学 博士研究生 博士 应届毕业生  面试权重:60% 试讲权重:40% 纳入编制管理 财政与税务学院联系人：管院长，025-86718258",
+   "04 财政与税务学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 1 不设 财政学(含税收学)、应用经济学、数量经济学 博士研究生 博士 不限  面试权重:60% 试讲权重:40% 纳入编制管理 财政与税务学院联系人：管院长，025-86718258",
+   "05 金融学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 2 不设 金融学（含保险学）、统计学、数量经济学、应用统计、理论经济学、应用经济学、产业经济学 博士研究生 博士 应届毕业生  面试权重:60% 试讲权重:40% 纳入编制管理 金融学院联系人：宣院长，025-86718268",
+   "06 金融学院教学科研教师 专任教师岗 从事符合岗位需求的教学科研工作 1 不设 金融学（含保险学）、统计学、数量经济学、应用统计、理论经济学、应用经济学、产业经济学 博士研究生 博士 不限  面试权重:60% 试讲权重:40% 纳入编制管理 金融学院联系人：宣院长，025-86718268"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "经济学院教学科研教师",
+    "major": "理论经济学、政治经济学、应用经济学、数量经济学、农林经济管理、管理科学与工程、数字经济、经济思想史、西方经济学、世界经济、人口资源与环境经济学、国民经济学、区域",
+    "degree": "博士研究生 博士",
+    "count": "2",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "经济学院教学科研教师",
+    "major": "理论经济学、政治经济学、应用经济学、数量经济学、农林经济管理、管理科学与工程、数字经济、经济思想史、西方经济学、世界经济、人口资源与环境经济学、国民经济学、区域",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "财政与税务学院教学科研教师",
+    "major": "财政学(含税收学)、应用经济学、数量经济学",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "财政与税务学院教学科研教师",
+    "major": "财政学(含税收学)、应用经济学、数量经济学",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "金融学院教学科研教师",
+    "major": "金融学（含保险学）、统计学、数量经济学、应用统计、理论经济学、应用经济学、产业经济学",
+    "degree": "博士研究生 博士",
+    "count": "2",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "金融学院教学科研教师",
+    "major": "金融学（含保险学）、统计学、数量经济学、应用统计、理论经济学、应用经济学、产业经济学",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "国际经贸学院教学科研教师",
+    "major": "计算机科学与技术、计算机应用技术、人工智能、大数据技术与工程、系统工程、计算机软件与理论、模式识别与智能系统、网络与信息安全、信息安全、管理科学与工程、企业管理",
+    "degree": "博士研究生 博士",
+    "count": "2",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "国际经贸学院教学科研教师",
+    "major": "计算机科学与技术、计算机应用技术、人工智能、大数据技术与工程、系统工程、计算机软件与理论、模式识别与智能系统、网络与信息安全、信息安全、管理科学与工程、企业管理",
+    "degree": "博士研究生 博士",
+    "count": "2",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "会计学院教学科研教师",
+    "major": "会计学、审计学、财务管理、资产评估、工商管理学、金融学（含保险学）、统计学、工商管理、企业管理（含：财务管理，市场营销，人力资源管理）、旅游管理、技术经济与管理",
+    "degree": "博士研究生 博士",
+    "count": "4",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "会计学院教学科研教师",
+    "major": "会计学、审计学、财务管理、资产评估、工商管理学、金融学（含保险学）、统计学、工商管理、企业管理（含：财务管理，市场营销，人力资源管理）、旅游管理、技术经济与管理",
+    "degree": "博士研究生 博士",
+    "count": "3",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "工商管理学院教学科研教师",
+    "major": "工商管理、企业管理、技术经济及管理、人力资源管理、旅游管理、应用经济学、产业经济学、管理科学与工程",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "管理科学与工程学院教学科研教师",
+    "major": "管理科学与工程、工程管理、物流工程、物流工程与管理、金融、金融学、信息资源管理、系统科学、系统工程、统计学、数学、基础数学、计算数学、计算机应用技术、计算机技术",
+    "degree": "博士研究生 博士",
+    "count": "2",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "管理科学与工程学院教学科研教师",
+    "major": "管理科学与工程、工程管理、物流工程、物流工程与管理、金融、金融学、信息资源管理、系统科学、系统工程、统计学、数学、基础数学、计算数学、计算机应用技术、计算机技术",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "应用数学学院教学科研教师",
+    "major": "基础数学、计算数学、概率论与数理统计、应用数学、运筹学与控制论、数学、统计学、系统科学、控制科学与工程、管理科学与工程、人口资源与环境经济学、金融学（含保险学）",
+    "degree": "博士研究生 博士",
+    "count": "3",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "应用数学学院教学科研教师",
+    "major": "基础数学、计算数学、概率论与数理统计、应用数学、运筹学与控制论、数学、统计学、系统科学、控制科学与工程、管理科学与工程、人口资源与环境经济学、金融学（含保险学）",
+    "degree": "博士研究生 博士",
+    "count": "3",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "粮食和物资学院教学科研教师",
+    "major": "理论经济学、应用经济学、工商管理、农林经济管理、技术经济及管理、管理科学与工程",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "粮食和物资学院教学科研教师",
+    "major": "理论经济学、应用经济学、工商管理、农林经济管理、技术经济及管理、管理科学与工程",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "梅西学院教学科研教师",
+    "major": "金融学、应用经济学、数量经济学、理论经济学、数字经济、统计学、应用统计、计算机应用技术、计算机科学与技术、大数据技术与工程、人工智能",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "江苏现代财税治理协同创新中心教学科研教师",
+    "major": "财政学（含税收学）、应用经济学、产业经济学、会计学",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "南京财经大学",
+    "post": "江苏现代财税治理协同创新中心教学科研教师",
+    "major": "财政学（含税收学）、应用经济学、产业经济学、会计学",
+    "degree": "博士研究生 博士",
+    "count": "1",
+    "reason": "专业含「应用经济学」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "【招聘公告】东南大学2026年专职科研人员招聘公告（第八批）",
+  "url": "https://rsc.seu.edu.cn/2026/1210/c54532a594025/page.htm",
+  "source": "官网·东南大学",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "2026年医师资格考试改革发展座谈会暨系列会议在常州校区举行",
+  "url": "https://www.njmu.edu.cn/2026/1210/c11543a312082/page.htm",
+  "source": "官网·南京医科大学",
+  "school": "南京医科大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京医科大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京财经大学艺术教育中心公开招聘教师考... 2026-03-23",
+  "url": "http://xxgk.nufe.edu.cn/info/1410/3001.htm",
+  "source": "官网·南京财经大学",
+  "school": "南京财经大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京财经大学"
+  ],
+  "pub_date": "2026-11-25",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京财经大学艺术教育中心公开招聘教师资... 2026-03-16",
+  "url": "http://xxgk.nufe.edu.cn/info/1410/2999.htm",
+  "source": "官网·南京财经大学",
+  "school": "南京财经大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京财经大学"
+  ],
+  "pub_date": "2026-11-25",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "10 2026-12 学校举行客座教授聘任仪式",
+  "url": "http://news.szut.edu.cn/info/1911/1297221.htm",
+  "source": "官网·苏州工学院",
+  "school": "苏州工学院",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "苏州工学院"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "喜报！我院19名教师入选连云港市第七期“521高层次人才培养工程”培养对象",
+  "url": "https://kdc.njmu.edu.cn/2026/1210/c6542a312071/page.htm",
+  "source": "官网·南京医科大学康达学院",
+  "school": "南京医科大学康达学院",
+  "city": "连云港",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南京医科大学康达学院"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南通大学2026年专职辅导员招聘公告（第二批）",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78506_11872912.html",
+  "source": "官网·南通大学",
+  "school": "南通大学",
+  "city": "南通",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南通大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业不限"
+  ],
+  "roles": [
+   "辅导员",
+   "行政管理"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "南通大学",
+    "post": "专职辅导员岗1",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "12",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "B",
+    "school": "南通大学",
+    "post": "专职辅导员岗2",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "12",
+    "reason": "专业不限"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "转发《关于举办连云港市首期求职能力实训师资培训班的通知》的通知",
+  "url": "https://kdhr.njmu.edu.cn/2026/0801/c15865a305142/page.htm",
+  "source": "官网·南京医科大学康达学院",
+  "school": "南京医科大学康达学院",
+  "city": "连云港",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南京医科大学康达学院"
+  ],
+  "pub_date": "2026-08-01",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "附件未能自动解析：关于举办连云港市首期求职能力实训师资培训班的通知.pdf：PDF 可能是扫描图片，需人工查看"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 公开招聘公告 关于三江学院公开招聘人员公告",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/12/8/art_93852_11871952.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "三江学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2026-12-17",
+  "schools": [
+   "三江学院"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「会计」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://jshrss.jiangsu.gov.cn/art/2026/12/8/art_93852_11871954.html"
+  ]
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 公开招聘公告 三江学院公开招聘人员公告",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/10/13/art_93852_11865006.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "三江学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2026-10-30",
+  "schools": [
+   "三江学院"
+  ],
+  "pub_date": "2026-10-13",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://jshrss.jiangsu.gov.cn/art/2026/10/13/art_93852_11865005.html",
+   "http://jshrss.jiangsu.gov.cn/art/2026/10/14/art_93852_11865008.html",
+   "http://jshrss.jiangsu.gov.cn/art/2026/10/14/art_93852_11865007.html"
+  ]
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 公开招聘公告 南京工业大学公开招聘人员公告",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/11/13/art_93852_11865009.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "南京工业大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-11-23",
+  "schools": [
+   "南京工业大学"
+  ],
+  "pub_date": "2026-11-13",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "相近专业「会计」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "5 科学研究院 技术转移专技岗 1 专业技术岗 年龄不超过40岁，即1986年1月1日以后出生 博士研究生阶段为 计算机科学与技术、化学工程与技术、材料科学与工程、生物工程、土木工程、生物医学工程 博士研究生 具有相应学位 1、具有2年以上成果转化、科技金融、创业孵化、科研项目管理、科创平台运营等相关工作经验",
+   "2、持有技术经理人、知识产权师、科技咨询师、会计师、创业孵化从业资格、法律职业资格（律师）等科创服务、金融、法律类资质证书优先"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "计划财务处 出纳岗",
+    "major": "硕士研究生阶段为 会计学、财务管理、审计、财政学、统计学、税务",
+    "degree": "硕士研究生 具有相应学位",
+    "count": "2",
+    "reason": "相近专业「会计」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 事业 南京工业大学公开招聘人员公示",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/11/27/art_57213_11866291.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "南京工业大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京工业大学",
+   "东南大学"
+  ],
+  "pub_date": "2026-11-27",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://jshrss.jiangsu.gov.cn/art/2026/9/16/art_57213_11830575.html"
+  ]
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 事业 南京审计大学公开招聘人员公示",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/11/20/art_57213_11862530.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "南京审计大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京审计大学"
+  ],
+  "pub_date": "2026-11-20",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "提到相近专业「审计」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 事业 南京中医药大学公开招聘人员公示",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/10/13/art_57213_11841242.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "南京中医药大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京中医药大学"
+  ],
+  "pub_date": "2026-10-13",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 事业 南京审计大学金审学院公开招聘人员公示",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/10/15/art_57213_11842238.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "南京审计大学金审学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南京审计大学金审学院",
+   "南京大学"
+  ],
+  "pub_date": "2026-10-15",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "提到相近专业「会计」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省人力资源和社会保障厅 事业 三江学院公开招聘人员公示",
+  "url": "http://jshrss.jiangsu.gov.cn/art/2026/8/28/art_57213_11821855.html",
+  "source": "江苏省人力资源和社会保障厅",
+  "school": "三江学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "三江学院",
+   "扬州大学"
+  ],
+  "pub_date": "2026-08-28",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://jshrss.jiangsu.gov.cn/art/2026/7/21/art_57213_11806311.html",
+   "http://jshrss.jiangsu.gov.cn/art/2026/7/17/art_57213_11805036.html"
+  ]
+ },
+ {
+  "title": "南京大学智慧网络与通信研究院 2026年度准聘长聘岗位（事业编制）招聘公告",
+  "url": "https://www.gaoxiaojob.com/company/detail/128327.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学环境学院吴兵课题组 2026年博士后招聘启事（环境/生态/生物/计算科学相关方向）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/435559.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "东南大学智能网联交通前沿技术研究中心 2026年诚聘博士后与优秀青年教师",
+  "url": "https://www.gaoxiaojob.com/company/detail/117772.html",
+  "source": "高校人才网-江苏",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "高年薪、高水平成果奖励，叠加人才资助！中国矿业大学2026年博士后招聘",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/383481.html",
+  "source": "高校人才网-江苏",
+  "school": "中国矿业大学",
+  "city": "徐州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "中国矿业大学"
+  ],
+  "pub_date": "2026-11-24",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「金融」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "博士后-经济管理学院 面议 江苏徐州 博士研究生",
+    "major": "理论经济学,应用经济学,管理科学与工程,工商管理,农林经济管理,公共管理学,信息资源管理（图书馆、情报与档案管理）,数字经济,旅游与酒店管理,金融学,审计",
+    "degree": "博士后-经济管理学院 面议 江苏徐州 博士研究生 理论经济学,应用经济学,管理科",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州高博职业学院医学院2026年公开选聘护理、药学或康复专业高层次人才公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/359121.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州高博职业学院",
+  "city": "苏州",
+  "stype": "民办专科",
+  "deadline": null,
+  "schools": [
+   "苏州高博职业学院",
+   "苏州大学",
+   "南京理工大学",
+   "苏州托普信息职业技术学院",
+   "苏州健雄职业技术学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "金陵科技学院2026年公开招聘44名高层次人才公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/450603.html",
+  "source": "高校人才网-江苏",
+  "school": "金陵科技学院",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-06-30",
+  "schools": [
+   "金陵科技学院",
+   "苏州大学应用技术学院",
+   "苏州工业职业技术学院"
+  ],
+  "pub_date": "2026-12-03",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「应用经济学」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "2 金陵科技学院 商学院 全额拨款 教师 专技岗 从事教学科研工作 2.0 不限 博士研究生 工商管理、应用经济学、管理科学与工程 取得相应学位 不限 教学试讲60%，面试40% 刘老师 025-86188876 https://zp.jit.edu.cn"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "商学院教师 面议 江苏南京 博士研究生",
+    "major": "应用经济学,管理科学与工程,工商管理",
+    "degree": "商学院教师 面议 江苏南京 博士研究生 应用经济学,管理科学与工程,工商管理 收",
+    "count": "",
+    "reason": "专业含「应用经济学」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "教师",
+    "major": "工商管理、应用经济学、管理科学与工程",
+    "degree": "博士研究生",
+    "count": "2.0",
+    "reason": "专业含「应用经济学」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州大学商学院2026年诚聘科研博士后研究人员",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/443347.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": "2027-05-05",
+  "schools": [
+   "苏州大学",
+   "苏州工业职业技术学院"
+  ],
+  "pub_date": "2026-11-06",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「金融」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "商学院设有应用经济学、工商管理两个博士后科研流动站，拥有应用经济学、工商管理两个一级学科博士点",
+   "工商管理一级学科为江苏省优势学科，应用经济学一级学科为江苏省重点学科",
+   "四、岗位需求 导师姓名 导师研究方向 招收人数 招收要求 联系人及邮箱 陈冬宇 金融科技 1 具备良好的编程和数据分析能力 陈老师 chendongyu@suda.edu.cn 冯博 运营管理与智能决策 1-2 熟悉优化建模与算法 冯老师 neu_fengbo@163.com 韩坚 区域经济产业创新 1 科研兴趣浓厚，",
+   "围绕金融科技与风险监管、科技金融与投融资生态方向，具备研究积累或明确研究设想",
+   "有金融、金融科技、政策分析成果优先",
+   "掌握微观计量、文本分析、机器学习等定量方法优先 刘老师 liul@suda.edu.cn 权小锋 公司财务与会计学 3 博士研究方向为会计、财务或金融相关领域"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-陈冬宇合作导师 面议 江苏苏州 博士研究生",
+    "major": "金融学",
+    "degree": "科研博士后研究人员-陈冬宇合作导师 面议 江苏苏州 博士研究生 金融学 收藏 申",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-韩坚合作导师 面议 江苏苏州 博士研究生",
+    "major": "理论经济学,应用经济学,统计学,管理科学与工程,工商管理,农林经济管理,公共管理学,信息资源管理（图书馆、情报与档案管理）,数字经济,旅游与酒店管理,金融学,审",
+    "degree": "科研博士后研究人员-韩坚合作导师 面议 江苏苏州 博士研究生 理论经济学,应用经",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-刘亮合作导师 面议 江苏苏州 博士研究生",
+    "major": "理论经济学,应用经济学,统计学,管理科学与工程,工商管理,农林经济管理,公共管理学,信息资源管理（图书馆、情报与档案管理）,数字经济,旅游与酒店管理,金融学,审",
+    "degree": "科研博士后研究人员-刘亮合作导师 面议 江苏苏州 博士研究生 理论经济学,应用经",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-权小锋合作导师 面议 江苏苏州 博士研究生",
+    "major": "工商管理,金融学",
+    "degree": "科研博士后研究人员-权小锋合作导师 面议 江苏苏州 博士研究生 工商管理,金融学",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-徐涛合作导师 面议 江苏苏州 博士研究生",
+    "major": "金融学",
+    "degree": "科研博士后研究人员-徐涛合作导师 面议 江苏苏州 博士研究生 金融学 收藏 申请",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "科研博士后研究人员-张斌合作导师 面议 江苏苏州 博士研究生",
+    "major": "理论经济学,应用经济学,统计学,管理科学与工程,工商管理,农林经济管理,公共管理学,信息资源管理（图书馆、情报与档案管理）,数字经济,旅游与酒店管理,金融学,审",
+    "degree": "科研博士后研究人员-张斌合作导师 面议 江苏苏州 博士研究生 理论经济学,应用经",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京理工大学泰州科技学院2026年下半年专任教师岗招聘公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/450269.html",
+  "source": "高校人才网-江苏",
+  "school": "南京理工大学泰州科技学院",
+  "city": "泰州",
+  "stype": "民办本科",
+  "deadline": "2026-12-15",
+  "schools": [
+   "南京理工大学泰州科技学院",
+   "南京理工大学",
+   "南京大学"
+  ],
+  "pub_date": "2026-12-03",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "岗位表中有金融对口岗位"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "张老师 13775669338 全日制博 财务管理、国际经济与贸易、会计学、经济与金融、人力资源管理、审计学、市场营销、大数据管理与运用"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "专任教师岗（博士研究生）-商学院 面议 江苏泰州 博士研究生",
+    "major": "应用经济学,工商管理,金融学,审计",
+    "degree": "专任教师岗（博士研究生）-商学院 面议 江苏泰州 博士研究生 应用经济学,工商管",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "专任教师岗（硕士研究生）-会计学/财务管理/审计学 面议 江苏泰州 硕士研究生",
+    "major": "工商管理,审计",
+    "degree": "专任教师岗（硕士研究生）-会计学/财务管理/审计学 面议 江苏泰州 硕士研究生 ",
+    "count": "",
+    "reason": "相近专业「审计」"
+   },
+   {
+    "tier": "A",
+    "school": "",
+    "post": "",
+    "major": "财务管理、国际经济与贸易、会计学、经济与金融、人力资源管理、审计学、市场营销、大数据管理与运用 （筹）",
+    "degree": "全日制博 士研究生",
+    "count": "若干",
+    "reason": "专业含「金融」"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "1.本科及研究生阶段所学专业为会计学、审计学等相关专业。 2.能够承担财务、会计",
+    "major": "会计学/财务管理/审计学",
+    "degree": "全日制硕 士研究生",
+    "count": "1",
+    "reason": "相近专业「会计」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京传媒学院2026年公开招聘公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/433415.html",
+  "source": "高校人才网-江苏",
+  "school": "南京传媒学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2026-12-31",
+  "schools": [
+   "南京传媒学院",
+   "南京大学"
+  ],
+  "pub_date": "2026-11-10",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "岗位表中有金融对口岗位"
+  ],
+  "roles": [
+   "专任教师",
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [
+   "4 9 文化管理学院 专任教师 工商管理、经济学等相关专业 1.财务管理：能够承担《智能财务与模拟实验》《大数据财务分析》《ERP原理与应用》《计量经济学》《平台经济与商业模式》《区块链与通证经济》《数字金融》《商业智能体》《商业人工智能导论》《AI伦理与治理》等相关课程教学"
+  ],
+  "rows": [
+   {
+    "tier": "A",
+    "school": "",
+    "post": "文化管理学院专任教师 面议 江苏南京 硕士研究生",
+    "major": "理论经济学,应用经济学,工商管理,数字经济,金融学",
+    "degree": "文化管理学院专任教师 面议 江苏南京 硕士研究生 理论经济学,应用经济学,工商管",
+    "count": "",
+    "reason": "专业含「金融」"
+   },
+   {
+    "tier": "C",
+    "school": "",
+    "post": "学生工作处专职辅导员 面议 江苏南京 硕士研究生",
+    "major": "马克思主义理论,教育学,心理学",
+    "degree": "学生工作处专职辅导员 面议 江苏南京 硕士研究生 马克思主义理论,教育学,心理学",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京交通职业技术学院2026年公开招聘高层次人才公告（第二批）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451902.html",
+  "source": "高校人才网-江苏",
+  "school": "南京交通职业技术学院",
+  "city": "南京",
+  "stype": "公办专科",
+  "deadline": "2026-12-29",
+  "schools": [
+   "南京交通职业技术学院",
+   "无锡学院",
+   "南京大学",
+   "苏州工业职业技术学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学地球科学与工程学院2026年12月招聘助理公告（XZ2026-441）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451906.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-28",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学化学学院2026年12月招聘科研人员公告（BW20260702）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451904.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-15",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州工业职业技术学院2026年12月面向社会招聘专任教师及辅导员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/452071.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州工业职业技术学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": "2026-12-18",
+  "schools": [
+   "苏州工业职业技术学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「金融」但仅招博士",
+   "相近专业「管理学」",
+   "附件未能自动解析：《苏州工业职业技术学院 2026 年下半年面向社会招聘专任教：下载失败（FetchError: HTTP 404）"
+  ],
+  "roles": [
+   "专任教师",
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "经济管理学院专任教师 面议 江苏苏州 博士研究生 全职",
+    "major": "理论经济学,应用经济学,数字经济,金融学",
+    "degree": "经济管理学院专任教师 面议 江苏苏州 博士研究生 全职 理论经济学,应用经济学,",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "学生工作处辅导员1 面议 江苏苏州 硕士研究生 全职",
+    "major": "政治学,社会学,教育学,中国语言文学,机械工程,电子科学与技术,信息与通信工程,计算机科学与技术,交通运输工程,环境科学与工程,公共管理学,艺术学理论,音乐与舞",
+    "degree": "学生工作处辅导员1 面议 江苏苏州 硕士研究生 全职 政治学,社会学,教育学,中",
+    "count": "",
+    "reason": "相近专业「管理学」"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "学生工作处辅导员2 面议 江苏苏州 硕士研究生 全职",
+    "major": "政治学,社会学,教育学,中国语言文学,机械工程,电子科学与技术,信息与通信工程,计算机科学与技术,交通运输工程,环境科学与工程,公共管理学,艺术学理论,音乐与舞",
+    "degree": "学生工作处辅导员2 面议 江苏苏州 硕士研究生 全职 政治学,社会学,教育学,中",
+    "count": "",
+    "reason": "相近专业「管理学」"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "学生工作处辅导员3 面议 江苏苏州 硕士研究生 全职",
+    "major": "政治学,社会学,教育学,中国语言文学,机械工程,电子科学与技术,信息与通信工程,计算机科学与技术,交通运输工程,环境科学与工程,公共管理学,艺术学理论,音乐与舞",
+    "degree": "学生工作处辅导员3 面议 江苏苏州 硕士研究生 全职 政治学,社会学,教育学,中",
+    "count": "",
+    "reason": "相近专业「管理学」"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "学生工作处辅导员4 面议 江苏苏州 硕士研究生 全职",
+    "major": "政治学,社会学,教育学,中国语言文学,机械工程,电子科学与技术,信息与通信工程,计算机科学与技术,交通运输工程,环境科学与工程,公共管理学,艺术学理论,音乐与舞",
+    "degree": "学生工作处辅导员4 面议 江苏苏州 硕士研究生 全职 政治学,社会学,教育学,中",
+    "count": "",
+    "reason": "相近专业「管理学」"
+   }
+  ],
+  "needs_manual": true
+ },
+ {
+  "title": "南京大学工程管理学院2026年12月招聘助理公告（XZ2026-447）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451908.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学",
+   "南京工业大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "相近专业「管理学」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "工程管理学院助理 面议 江苏南京 本科",
+    "major": "工程管理学院助理 面议 江苏南京 本科  收藏 申请职位",
+    "degree": "工程管理学院助理 面议 江苏南京 本科  收藏 申请职位",
+    "count": "",
+    "reason": "相近专业「管理学」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学化学学院2026年12月招聘科研人员公告（BW20260701）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451907.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-15",
+  "schools": [
+   "南京大学",
+   "南京工业大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "前后端程序开发岗招聘石油/天然气专业人员岗招聘水利水电工程师/专业人员岗招聘材料工程师/专业人员岗招聘医疗器械研发岗招聘金融管理岗招聘金融产品岗招聘投融资岗招聘物业运营与管理岗招聘吉林招聘黑龙江招聘江西招聘湖南招聘台湾招聘呼和浩特招聘杭州招"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省宿迁学院2026年人才招聘公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/381896.html",
+  "source": "高校人才网-江苏",
+  "school": "宿迁学院",
+  "city": "宿迁",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "宿迁学院"
+  ],
+  "pub_date": "2026-12-07",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "专任教师"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南通理工学院 2026年博士人才招聘公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/383606.html",
+  "source": "高校人才网-江苏",
+  "school": "南通理工学院",
+  "city": "南通",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南通理工学院"
+  ],
+  "pub_date": "2026-10-20",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「金融」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "博士人才-商学院（科技商学院） 面议 江苏南通 博士研究生",
+    "major": "管理科学与工程,工商管理,旅游与酒店管理,金融学",
+    "degree": "博士人才-商学院（科技商学院） 面议 江苏南通 博士研究生 管理科学与工程,工商",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "博士人才-区域发展研究院 面议 江苏南通 博士研究生",
+    "major": "理论经济学,应用经济学,法学与法律,管理科学与工程,数字经济,人工智能,金融学",
+    "degree": "博士人才-区域发展研究院 面议 江苏南通 博士研究生 理论经济学,应用经济学,法",
+    "count": "",
+    "reason": "专业含「金融」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学天文与空间科学学院刘慧根课题组2026年12月招聘1名特任助理研究员公告（YJGC202608051）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451911.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-01-22",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「应用经济学」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "校人才网香港高校人才网天津高校人才网陕西高校人才网西安高校人才网辽宁高校人才网沈阳高校人才网贵阳高校人才网昆明高校人才网应用经济学招聘体育学招聘考古学及博物馆招聘地理学招聘计算机科学与技术招聘人工智能招聘交通运输工程招聘城乡规划学招聘网络空"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学化学学院2026年12月招聘科研人员公告（XZ2026-235）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451909.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-15",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "其他计算机专业人员岗招聘兵器工程师/专业人员岗招聘安全工程师/专业人员岗招聘医疗器械生产/质量管理岗招聘基金岗招聘互联网金融岗招聘物业运营与管理岗招聘家政婚庆美容相关岗招聘上海招聘江西招聘山东招聘陕西招聘台湾招聘太原招聘呼和浩特招聘连云港招"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学电子科学与工程学院马展课题组2026年12月招聘1名特任副研究员公告（YJ20260586）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451832.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-16",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学电子科学与工程学院刘斌课题组2026年12月招聘1名特任副研究员公告（YJ20260587）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451912.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-16",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "/网格员招聘校医人员招聘其他人力资源岗招聘猎头顾问招聘其他运营岗招聘冶金工程师/专业人员岗招聘电力工程师/专业人员岗招聘金融管理岗招聘项目管理招聘农林牧渔技术人员岗招聘辽宁招聘安徽招聘江西招聘河南招聘湖北招聘广西招聘四川招聘甘肃招聘青海招聘"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京晓庄学院2026年公开招聘高层次人才拟聘用人员名单公示（七）",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261210_6061117.html",
+  "source": "南京市人力资源和社会保障局",
+  "school": "南京晓庄学院",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京晓庄学院",
+   "南京大学",
+   "扬州大学"
+  ],
+  "pub_date": "2026-12-10",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学法学院刘勇课题组2026年12月招聘1名特任助理研究员公告（YJ20260661）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451765.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-16",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「应用经济学」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "校人才网广东高校人才网东莞高校人才网佛山高校人才网海南高校人才网香港高校人才网陕西高校人才网吉林高校人才网拉萨高校人才网应用经济学招聘教育学招聘化学招聘大气科学招聘光学工程招聘矿业工程招聘轻工技术与工程招聘兵器科学与技术招聘城乡规划学招聘工"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市溧水区所属事业单位2026年公开招聘拟聘用人员名单公示（三）",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261208_6059323.html",
+  "source": "南京市人力资源和社会保障局",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "苏州大学",
+    "post": "",
+    "major": "苏州大学上海妙可士材料科技有限公司62.165.163.62合格合格递补",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学物理学院2026年12月招聘科研人员公告（XZ2026-442）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451910.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-10",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才拟聘用人员名单公示（二）",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261208_6059163.html",
+  "source": "南京市人力资源和社会保障局",
+  "school": "南京中医药大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京中医药大学",
+   "南京医科大学",
+   "南京大学",
+   "江苏大学"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [
+   "21 南京市卫生健康委员会 南京市中医院 高级会计师 纪莉莎 硕士研究生 金融与会计 英国谢菲尔德大学 高级会计师 江苏省医药有限公司 83.40 83.40 1 合格 合格 编内"
+  ],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学84.6084.601合格合格编内2南京市卫生健康委员会南京市中医院骨伤科研究人员唐雨婷博士研究生遗传学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学助理研究员84.2084.201合格合格编内3南京市卫生健康委员会南京市中医院骨伤科医师周士杰博士研究生中医骨伤科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学84.0084.001合格合格编内4南京市卫生健康委员会南京市中医院研究型医院发展中心研究人员王一苇博士研究生针灸与东方医学A0MA中西医结合研究",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院86.8086.801合格合格编内6南京市卫生健康委员会南京市中医院临床医师1何静硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.8085.802合格合格编内7南京市卫生健康委员会南京市中医院临床医师1张慧硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.8085.802合格合格编内8南京市卫生健康委员会南京市中医院临床医师1董灿硕士研究生中医内科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.2085.204合格合格编内9南京市卫生健康委员会南京市中医院临床医师1王玉硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.2085.204合格合格编内10南京市卫生健康委员会南京市中医院临床医师1刘畅畅硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.0085.006合格合格编内11南京市卫生健康委员会南京市中医院临床医师1徐成成硕士研究生中医内科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.0085.006合格合格编内12南京市卫生健康委员会南京市中医院临床医师1丁银银硕士研究生中医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院84.8084.808合格合格编内13南京市卫生健康委员会南京市中医院临床医师1檀家俊硕士研究生外科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京大学",
+    "post": "",
+    "major": "南京大学副主任医师南京市中医院84.0084.009合格合格编内14南京市卫生健康委员会南京市中医院临床医师1司中华硕士研究生中西医结合临床",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院83.8083.8010合格合格编内15南京市卫生健康委员会南京市中医院临床医师2卢俊浩本科临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江苏大学",
+    "post": "",
+    "major": "江苏大学副主任医师上海外服江苏人力资源服务有限公司南京分公司84.4084.401合格合格编外16南京市卫生健康委员会南京市中医院临床医师2王小江本科临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副主任医师上海外服江苏人力资源服务有限公司南京分公司83.8083.802合格合格编外17南京市卫生健康委员会南京市中医院临床技师陈骋本科康复治疗学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州大学附属第一医院（苏州市第一人民医院）2026年招聘3名院前急救站院前急救医生公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/450158.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": "2027-06-01",
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-02",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省人民医院（南京医科大学第一附属医院、妇幼保健院）儿童保健科2026年12月招聘1名检验技师辅助人员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451860.html",
+  "source": "高校人才网-江苏",
+  "school": "南京医科大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-15",
+  "schools": [
+   "南京医科大学",
+   "常州大学"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才拟聘用人员名单公示（五）",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261208_6059158.html",
+  "source": "南京市人力资源和社会保障局",
+  "school": "江苏大学",
+  "city": "镇江",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京中医药大学",
+   "南京医科大学",
+   "南京大学",
+   "南京航空航天大学金城学院",
+   "江苏大学",
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "附近文字可能相关（PDF 近似识别，请核对）"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副研究员南京市妇幼保健院86.5786.571合格合格编内2南京市卫生健康委员会南京市妇幼保健院妇产科1杨烨博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院85.7185.712合格合格编内3南京市卫生健康委员会南京市妇幼保健院妇产科1栾婷博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院84.1484.143合格合格编内4南京市卫生健康委员会南京市妇幼保健院妇产科1吴丹博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院83.7183.715合格合格编内5南京市卫生健康委员会南京市妇幼保健院妇产科1唐晓彤博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院83.1483.146合格合格编内6南京市卫生健康委员会南京市妇幼保健院妇产科1陈玲博士研究生临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京大学",
+    "post": "",
+    "major": "南京大学主治医师南京市妇幼保健院83.1483.146合格合格编内7南京市卫生健康委员会南京市妇幼保健院妇产科1王兴博士研究生基础医学上海交通大学助理研究员南京",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副主任医师南京市妇幼保健院83.4383.431合格合格编内9南京市卫生健康委员会南京市妇幼保健院妇产科2戴晨诚博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院82.1482.142合格合格编内10南京市卫生健康委员会南京市妇幼保健院妇产科2张咪博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院81.8681.863合格合格编内11南京市卫生健康委员会南京市妇幼保健院妇产科2杨小璇博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院81814合格合格编内12南京市卫生健康委员会南京市妇幼保健院妇产科2刘光泉博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院78.7178.715合格合格编内13南京市卫生健康委员会南京市妇幼保健院妇产科2丁峥峥博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院78.5778.576合格合格编内14南京市卫生健康委员会南京市妇幼保健院妇产科2徐文丹博士研究生围产医学与胎儿学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "苏州大学",
+    "post": "",
+    "major": "苏州大学主治医师南京市妇幼保健院77.5777.577合格合格编内15南京市卫生健康委员会南京市妇幼保健院妇产科3廖凯硕士研究生临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主任医师南京市妇幼保健院83831合格合格编内16南京市卫生健康委员会南京市妇幼保健院妇产科3郭君丽硕士研究生妇产科学郑州大学主任医师南京市妇幼保健",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主管技师南京市妇幼保健院85.4385.431合格合格编内18南京市卫生健康委员会南京市妇幼保健院生殖医学中心周帅博士研究生生殖医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学助理研究员南京市妇幼保健院83.1483.142合格合格编内19南京市卫生健康委员会南京市妇幼保健院生殖医学中心王丛静博士研究生生殖医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主管技师南京市妇幼保健院82.8682.863合格合格编内20南京市卫生健康委员会南京市妇幼保健院护理袁亚苹本科护理学徐州医学院副主任护师江苏省外事",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任护师江苏省外事服务中心有限公司78.7178.713合格合格编外23南京市卫生健康委员会南京市妇幼保健院超声科杨璐本科医学影像学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "B",
+    "school": "江苏大学",
+    "post": "",
+    "major": "江苏大学副主任医师南京恒信医院80.1480.141合格合格编外24南京市卫生健康委员会南京市妇幼保健院财务处周曼琳本科会计学（CIMA方向）",
+    "degree": "",
+    "count": "",
+    "reason": "附近文字可能相关（PDF 近似识别，请核对）"
+   },
+   {
+    "tier": "C",
+    "school": "南京航空航天大学金城学院",
+    "post": "",
+    "major": "南京航空航天大学金城学院高级会计师江苏省外事服务中心有限公司85.4385.431合格合格编外",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京晓庄学院2026年公开招聘高层次人才拟聘用人员名单（七）.xls",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261210588106553775.xls",
+  "source": "南京市人力资源和社会保障局",
+  "school": "南京晓庄学院",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京晓庄学院",
+   "南京大学",
+   "扬州大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市溧水区所属事业单位2026年公开招聘拟聘用人员名单（三）.xlsx",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261208598782394997.xlsx",
+  "source": "南京市人力资源和社会保障局",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "苏州大学",
+    "post": "",
+    "major": "苏州大学上海妙可士材料科技有限公司62.165.163.62合格合格递补",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市交通运输局所属事业单位2026年公开招聘拟聘用人员名单（三）.xls",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261208551529568272.xls",
+  "source": "南京市人力资源和社会保障局",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "东南大学",
+    "post": "",
+    "major": "东南大学华设设计集团股份有限公司71.877.374.553合格合格",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才拟聘用人员名单（二）.xlsx",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261208554723469224.xlsx",
+  "source": "南京市人力资源和社会保障局",
+  "school": "南京中医药大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京中医药大学",
+   "南京医科大学",
+   "南京大学",
+   "江苏大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [
+   "21 南京市卫生健康委员会 南京市中医院 高级会计师 纪莉莎 硕士研究生 金融与会计 英国谢菲尔德大学 高级会计师 江苏省医药有限公司 83.40 83.40 1 合格 合格 编内"
+  ],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学84.6084.601合格合格编内2南京市卫生健康委员会南京市中医院骨伤科研究人员唐雨婷博士研究生遗传学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学助理研究员84.2084.201合格合格编内3南京市卫生健康委员会南京市中医院骨伤科医师周士杰博士研究生中医骨伤科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学84.0084.001合格合格编内4南京市卫生健康委员会南京市中医院研究型医院发展中心研究人员王一苇博士研究生针灸与东方医学A0MA中西医结合研究",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院86.8086.801合格合格编内6南京市卫生健康委员会南京市中医院临床医师1何静硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.8085.802合格合格编内7南京市卫生健康委员会南京市中医院临床医师1张慧硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.8085.802合格合格编内8南京市卫生健康委员会南京市中医院临床医师1董灿硕士研究生中医内科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.2085.204合格合格编内9南京市卫生健康委员会南京市中医院临床医师1王玉硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.2085.204合格合格编内10南京市卫生健康委员会南京市中医院临床医师1刘畅畅硕士研究生中医学（中西医结合）",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.0085.006合格合格编内11南京市卫生健康委员会南京市中医院临床医师1徐成成硕士研究生中医内科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院85.0085.006合格合格编内12南京市卫生健康委员会南京市中医院临床医师1丁银银硕士研究生中医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院84.8084.808合格合格编内13南京市卫生健康委员会南京市中医院临床医师1檀家俊硕士研究生外科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京大学",
+    "post": "",
+    "major": "南京大学副主任医师南京市中医院84.0084.009合格合格编内14南京市卫生健康委员会南京市中医院临床医师1司中华硕士研究生中西医结合临床",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任中医师南京市中医院83.8083.8010合格合格编内15南京市卫生健康委员会南京市中医院临床医师2卢俊浩本科临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江苏大学",
+    "post": "",
+    "major": "江苏大学副主任医师上海外服江苏人力资源服务有限公司南京分公司84.4084.401合格合格编外16南京市卫生健康委员会南京市中医院临床医师2王小江本科临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副主任医师上海外服江苏人力资源服务有限公司南京分公司83.8083.802合格合格编外17南京市卫生健康委员会南京市中医院临床技师陈骋本科康复治疗学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才拟聘用人员名单（五）.xlsx",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261208553661020724.xlsx",
+  "source": "南京市人力资源和社会保障局",
+  "school": "江苏大学",
+  "city": "镇江",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京中医药大学",
+   "南京医科大学",
+   "南京大学",
+   "南京航空航天大学金城学院",
+   "江苏大学",
+   "苏州大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "附近文字可能相关（PDF 近似识别，请核对）"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副研究员南京市妇幼保健院86.5786.571合格合格编内2南京市卫生健康委员会南京市妇幼保健院妇产科1杨烨博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院85.7185.712合格合格编内3南京市卫生健康委员会南京市妇幼保健院妇产科1栾婷博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院84.1484.143合格合格编内4南京市卫生健康委员会南京市妇幼保健院妇产科1吴丹博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院83.7183.715合格合格编内5南京市卫生健康委员会南京市妇幼保健院妇产科1唐晓彤博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院83.1483.146合格合格编内6南京市卫生健康委员会南京市妇幼保健院妇产科1陈玲博士研究生临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京大学",
+    "post": "",
+    "major": "南京大学主治医师南京市妇幼保健院83.1483.146合格合格编内7南京市卫生健康委员会南京市妇幼保健院妇产科1王兴博士研究生基础医学上海交通大学助理研究员南京",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学副主任医师南京市妇幼保健院83.4383.431合格合格编内9南京市卫生健康委员会南京市妇幼保健院妇产科2戴晨诚博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院82.1482.142合格合格编内10南京市卫生健康委员会南京市妇幼保健院妇产科2张咪博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院81.8681.863合格合格编内11南京市卫生健康委员会南京市妇幼保健院妇产科2杨小璇博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院81814合格合格编内12南京市卫生健康委员会南京市妇幼保健院妇产科2刘光泉博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院78.7178.715合格合格编内13南京市卫生健康委员会南京市妇幼保健院妇产科2丁峥峥博士研究生妇产科学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主治医师南京市妇幼保健院78.5778.576合格合格编内14南京市卫生健康委员会南京市妇幼保健院妇产科2徐文丹博士研究生围产医学与胎儿学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "苏州大学",
+    "post": "",
+    "major": "苏州大学主治医师南京市妇幼保健院77.5777.577合格合格编内15南京市卫生健康委员会南京市妇幼保健院妇产科3廖凯硕士研究生临床医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主任医师南京市妇幼保健院83831合格合格编内16南京市卫生健康委员会南京市妇幼保健院妇产科3郭君丽硕士研究生妇产科学郑州大学主任医师南京市妇幼保健",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主管技师南京市妇幼保健院85.4385.431合格合格编内18南京市卫生健康委员会南京市妇幼保健院生殖医学中心周帅博士研究生生殖医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学助理研究员南京市妇幼保健院83.1483.142合格合格编内19南京市卫生健康委员会南京市妇幼保健院生殖医学中心王丛静博士研究生生殖医学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "",
+    "major": "南京医科大学主管技师南京市妇幼保健院82.8682.863合格合格编内20南京市卫生健康委员会南京市妇幼保健院护理袁亚苹本科护理学徐州医学院副主任护师江苏省外事",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "",
+    "major": "南京中医药大学副主任护师江苏省外事服务中心有限公司78.7178.713合格合格编外23南京市卫生健康委员会南京市妇幼保健院超声科杨璐本科医学影像学",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "B",
+    "school": "江苏大学",
+    "post": "",
+    "major": "江苏大学副主任医师南京恒信医院80.1480.141合格合格编外24南京市卫生健康委员会南京市妇幼保健院财务处周曼琳本科会计学（CIMA方向）",
+    "degree": "",
+    "count": "",
+    "reason": "附近文字可能相关（PDF 近似识别，请核对）"
+   },
+   {
+    "tier": "C",
+    "school": "南京航空航天大学金城学院",
+    "post": "",
+    "major": "南京航空航天大学金城学院高级会计师江苏省外事服务中心有限公司85.4385.431合格合格编外",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京市交通运输局所属事业单位2026年公开招聘拟聘用人员名单公示（三）",
+  "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261208_6059155.html",
+  "source": "南京市人力资源和社会保障局",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "东南大学",
+    "post": "",
+    "major": "东南大学华设设计集团股份有限公司71.877.374.553合格合格",
+    "degree": "",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "扬州大学附属中学2026年12月公开招聘教师公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/451556.html",
+  "source": "高校人才网-江苏",
+  "school": "扬州大学",
+  "city": "扬州",
+  "stype": "公办本科",
+  "deadline": "2026-12-14",
+  "schools": [
+   "扬州大学"
+  ],
+  "pub_date": "2026-12-08",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "相近专业「统计」",
+   "附件未能自动解析：2026年12月扬州大学附属中学公开招聘教师岗位条件简介表.：下载失败（FetchError: HTTP 403）；2026年12月扬州大学附属中学公开招聘教师报考指南.doc：下载失败（FetchError: HTTP 403）"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "高中数学教师1 面议 江苏扬州 硕士研究生",
+    "major": "教育学,数学,统计学",
+    "degree": "高中数学教师1 面议 江苏扬州 硕士研究生 教育学,数学,统计学 收藏 申请职位",
+    "count": "",
+    "reason": "相近专业「统计」"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "高中数学教师2 面议 江苏扬州 硕士研究生",
+    "major": "教育学,数学,统计学",
+    "degree": "高中数学教师2 面议 江苏扬州 硕士研究生 教育学,数学,统计学 收藏 申请职位",
+    "count": "",
+    "reason": "相近专业「统计」"
+   }
+  ],
+  "needs_manual": true
+ },
+ {
+  "title": "2026年无锡市卫生健康委员会直属事业单位公开招聘专业技术人才拟聘用人员公示（三）",
+  "url": "https://hrss.wuxi.gov.cn/doc/2026/11/11/4856570.shtml",
+  "source": "无锡市人力资源和社会保障局",
+  "school": "南京医科大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学",
+   "南京中医药大学",
+   "南京医科大学",
+   "南通大学",
+   "徐州医科大学",
+   "江南大学",
+   "苏州大学"
+  ],
+  "pub_date": "2026-11-11",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘进展",
+  "reasons": [
+   "相近专业「统计」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "消化内科医师",
+    "major": "内科学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "徐州医科大学",
+    "post": "麻醉科医师",
+    "major": "麻醉学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南通大学",
+    "post": "麻醉科医师",
+    "major": "麻醉学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "急诊内科医师",
+    "major": "急诊医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "急诊内科医师",
+    "major": "急诊医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "急诊内科医师",
+    "major": "内科学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "急诊内科医师",
+    "major": "内科学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "东南大学",
+    "post": "病理科医师",
+    "major": "临床医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南通大学",
+    "post": "超声医学科医师",
+    "major": "超声医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "苏州大学",
+    "post": "超声医学科医师",
+    "major": "超声医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "心脏超声科医师",
+    "major": "超声医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南通大学",
+    "post": "影像（介入）科医师",
+    "major": "影像医学与核医学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "医学影像科医师",
+    "major": "放射影像学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "医学影像科技师",
+    "major": "放射影像学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京医科大学",
+    "post": "护士",
+    "major": "护理",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "护士",
+    "major": "护理",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南通大学",
+    "post": "护士",
+    "major": "护理",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京中医药大学",
+    "post": "麻醉科护士",
+    "major": "护理",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "麻醉科护士",
+    "major": "护理",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南通大学",
+    "post": "临床研究中心",
+    "major": "免疫学",
+    "degree": "本科 硕士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "影像（核医学）科医师",
+    "major": "影像医学与核医学",
+    "degree": "博士研究生 博士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "B",
+    "school": "南京医科大学",
+    "post": "传染病监测预警人员",
+    "major": "流行病与卫生统计学",
+    "degree": "研究生 硕士",
+    "count": "",
+    "reason": "相近专业「统计」"
+   }
+  ],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://hrss.wuxi.gov.cn/doc/2026/11/11/4856570.shtml"
+  ]
+ },
+ {
+  "title": "2026年无锡市卫生健康委员会直属事业单位公开招聘高端类专技人才拟聘用人员公示（十）",
+  "url": "https://hrss.wuxi.gov.cn/doc/2026/11/11/4856562.shtml",
+  "source": "无锡市人力资源和社会保障局",
+  "school": "江南大学",
+  "city": "无锡",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "江南大学"
+  ],
+  "pub_date": "2026-11-11",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "技术骨干",
+    "major": "修复口腔医学",
+    "degree": "博士研究生 博士",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江南大学",
+    "post": "技术骨干",
+    "major": "肿瘤学",
+    "degree": "博士研究生 博士",
+    "count": "",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://hrss.wuxi.gov.cn/doc/2026/11/11/4856562.shtml"
+  ]
+ },
+ {
+  "title": "无锡学院2026年公开招聘高层次人才拟录用人员公示（六）",
+  "url": "https://hrss.wuxi.gov.cn/doc/2026/11/09/4855460.shtml",
+  "source": "无锡市人力资源和社会保障局",
+  "school": "无锡学院",
+  "city": "无锡",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "无锡学院",
+   "南京信息工程大学"
+  ],
+  "pub_date": "2026-11-09",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false,
+  "alt_urls": [
+   "http://hrss.wuxi.gov.cn/doc/2026/11/09/4855460.shtml"
+  ]
+ },
+ {
+  "title": "连云港市2026年市属事业单位统一公开招聘拟聘用人员公示（第二批）",
+  "url": "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/3b37e8ba-eeba-44e9-a725-2a934a20dd19.html",
+  "source": "连云港市人力资源和社会保障局",
+  "school": "南京财经大学红山学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2026-07-20",
+  "schools": [
+   "南京财经大学红山学院"
+  ],
+  "pub_date": "2026-07-17",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘进展",
+  "reasons": [
+   "岗位表中有金融对口岗位"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [
+   "02 财会岗位 1 李晓敬 本科 金融学 77 77.30 77.15 1 匹配"
+  ],
+  "rows": [
+   {
+    "tier": "A",
+    "school": "南京财经大学红山学院",
+    "post": "财会岗位",
+    "major": "金融学",
+    "degree": "本科",
+    "count": "1",
+    "reason": "专业含「金融」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "无锡学院2026年公开选聘中层干部公告",
+  "url": "http://hrss.wuxi.gov.cn/doc/2026/09/21/4834089.shtml",
+  "source": "无锡市人力资源和社会保障局",
+  "school": "无锡学院",
+  "city": "无锡",
+  "stype": "公办本科",
+  "deadline": "2026-11-30",
+  "schools": [
+   "无锡学院",
+   "南京信息工程大学"
+  ],
+  "pub_date": "2026-09-21",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业不限"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "发展规划处处长",
+    "major": "不限",
+    "degree": "研究生学历",
+    "count": "1",
+    "reason": "专业不限"
+   }
+  ],
+  "needs_manual": false,
+  "alt_urls": [
+   "https://hrss.wuxi.gov.cn/doc/2026/09/21/4834089.shtml"
+  ]
+ },
+ {
+  "title": "连云港职业技术学院2026年公开招聘工艺美术教师公告",
+  "url": "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/432bbdf1-855c-48dc-ba87-1173115f8d2b.html",
+  "source": "连云港市人力资源和社会保障局",
+  "school": "连云港职业技术学院",
+  "city": "连云港",
+  "stype": "公办专科",
+  "deadline": "2026-12-16",
+  "schools": [
+   "连云港职业技术学院"
+  ],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业不限"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "连云港职业技术学院",
+    "post": "工艺美术教师",
+    "major": "不限",
+    "degree": "本科及以上",
+    "count": "1.0",
+    "reason": "专业不限"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "连云港市2026年市属事业单位统一公开招聘拟聘用人员公示（第一批）",
+  "url": "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/bc2e8275-29e6-4e33-8a43-9eaccad30ff3.html",
+  "source": "连云港市人力资源和社会保障局",
+  "school": "扬州大学",
+  "city": "扬州",
+  "stype": "公办本科",
+  "deadline": "2026-07-07",
+  "schools": [
+   "南京林业大学",
+   "常州大学",
+   "扬州大学",
+   "江苏科技大学"
+  ],
+  "pub_date": "2026-07-06",
+  "first_seen": "2026-12-10",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [
+   "财务财会岗位 1 徐晟轩 金融学 上海外国语大学 72.8 77.30 75.05 1 匹配",
+   "财务财会岗位 1 吴书馨 应用经济学 广西师范大学 72.3 72.80 72.55 1 匹配",
+   "会计岗位 1 叶凯悦 本科 互联网金融 衢州学院 72.5 76.60 74.55 2 匹配 递补"
+  ],
+  "rows": [
+   {
+    "tier": "C",
+    "school": "扬州大学",
+    "post": "人才测评及考 务管理岗位2",
+    "major": "语言学及应用 语言学",
+    "degree": "硕士 研究生",
+    "count": "1",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "江苏科技大学",
+    "post": "",
+    "major": "船舶与海洋工 程",
+    "degree": "本科",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "常州大学",
+    "post": "矛盾调处接待 岗位2",
+    "major": "法学",
+    "degree": "本科",
+    "count": "1",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "南京林业大学",
+    "post": "林业岗位",
+    "major": "风景园林",
+    "degree": "本科",
+    "count": "1",
+    "reason": ""
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏省连云港中医药高等职业技术学校2026年第二次公开招聘编制内博士研究生公告",
+  "url": "http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/7c58fde8-9a4c-4a5c-8908-4bceeab1d527.html",
+  "source": "连云港市人力资源和社会保障局",
+  "school": "",
+  "city": "",
+  "stype": "",
+  "deadline": "2026-12-21",
+  "schools": [],
+  "pub_date": "2026-12-09",
+  "first_seen": "2026-12-10",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「经济类」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "|5 |经济类      |政治经济学，经 |经济学，国际经济|财政，财务管理，税务|",
+   "|  |            |济思想史，经济 |与贸易，财政学，|，金融管理与实务，国|",
+   "|  |            |史，西方经济学 |金融学，国民经济|际金融，金融与证券，|",
+   "|  |            |，世界经济，人 |管理，贸易经济，|金融保险，金融与保险|",
+   "|  |            |口、资源与环境 |保险，金融工程，|，保险实务，医疗保险|",
+   "|  |            |济学，区域经济 |网络经济学，体育|评估与管理，证券投资|"
+  ],
   "rows": [],
   "needs_manual": false
  }
