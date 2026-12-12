@@ -25804,5 +25804,257 @@
    }
   ],
   "needs_manual": false
+ },
+ {
+  "title": "连云港师范学院2025年公开招聘博士研究生拟聘用人员公示（第二批）",
+  "url": "https://www.lygsf.edu.cn/2026/0106/c1152a39326/page.htm",
+  "source": "官网·连云港师范学院",
+  "school": "连云港师范学院",
+  "city": "连云港",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "连云港师范学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-12",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [
+   "附件未能自动解析：详情页连续 3 天打不开（FetchError: HTTP 410）"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "高层次及紧缺人才公开招聘面试及总成绩公示 （2026年下半年第一批次）",
+  "url": "https://www.jssvc.edu.cn/xxgg/202611/t20261112_605621.shtml",
+  "source": "官网·苏州职业技术大学",
+  "school": "苏州职业技术大学",
+  "city": "苏州",
+  "stype": "职业本科",
+  "deadline": null,
+  "schools": [
+   "苏州职业技术大学"
+  ],
+  "pub_date": "2026-12-11",
+  "first_seen": "2026-12-12",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "教职工岗位聘用及考核办法",
+  "url": "http://zzrs.cxxy.seu.edu.cn/2021/0324/c1327a46540/page.htm",
+  "source": "官网·东南大学成贤学院",
+  "school": "东南大学成贤学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "东南大学成贤学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "附件未能自动解析：详情页连续 3 天打不开（FetchError: HTTP 403）"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "苏州大学苏州医学院基础医学院（合作导师吴淑燕）2026年诚聘科研博士后研究人员",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/452475.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": "2027-06-10",
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-11",
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学全球人文研究院2027年度招聘准聘长聘岗位人员（事业编制）公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/452492.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-12-31",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-11",
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "2. 人员招聘信息",
+  "url": "http://www.hyit.edu.cn/rczp/zpgg.htm",
+  "source": "官网·淮安大学",
+  "school": "淮安大学",
+  "city": "淮安",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "淮安大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "附件未能自动解析：详情页连续 3 天打不开（FetchError: HTTP 404）"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "聚焦合成生物前沿 深化协同育人——化学与生物工程学院举办合成生物学专题讲座暨学院导师聘任仪式",
+  "url": "https://www.nnutc.edu.cn/info/1581/68701.htm",
+  "source": "官网·南京师范大学泰州学院",
+  "school": "南京师范大学泰州学院",
+  "city": "泰州",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南京师范大学泰州学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "附件未能自动解析：详情页连续 3 天打不开（FetchError: HTTP 412）"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "南京大学艺术学院2026年12月招聘1名特任副研究员公告（YJ20260644）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/452497.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-31",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-11",
+  "first_seen": "2026-12-12",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "制作策划岗招聘演艺演出岗招聘电商运营岗招聘其他运营岗招聘前后端程序开发岗招聘食品/粮食专业人员岗招聘临床测试与研究岗招聘金融管理岗招聘物业运营与管理岗招聘供应链岗招聘家政婚庆美容相关岗招聘社工/志愿者招聘江苏招聘江西招聘广西招聘重庆招聘四川"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学艺术学院2026年12月招聘1名特任副研究员公告（YJ20260643）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/452494.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-31",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-11",
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "2026-06-29 | 新闻网 【现代快报】招考专家说 | 三江学院：见证每步成长 点亮每个梦想",
+  "url": "https://www.sju.edu.cn/b8/79/c4609a112761/page.htm",
+  "source": "官网·三江学院",
+  "school": "三江学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "三江学院"
+  ],
+  "pub_date": "2026-06-29",
+  "first_seen": "2026-12-12",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "附件未能自动解析：详情页连续 3 天打不开（FetchError: HTTP 412）"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
  }
 ]
