@@ -146,10 +146,10 @@
    "https://www.szjm.edu.cn/xxgk/",
    "https://www.szjm.edu.cn/rsc/"
   ],
-  "discovered": "2026-12-12",
-  "home_failed": false,
+  "discovered": "2000-01-01",
+  "home_failed": true,
   "note": "官网已验证",
-  "last_status": "ok",
+  "last_status": "error",
   "configured_home": "https://www.szjm.edu.cn/",
   "manual_lists": []
  },
@@ -282,7 +282,7 @@
    "https://xxgk.ntvu.edu.cn/"
   ],
   "manual_lists": [],
-  "discovered": "2026-12-06",
+  "discovered": "2026-12-13",
   "note": "官网已验证"
  },
  "常州工业职业技术学院": {
@@ -565,7 +565,7 @@
   "home": "https://www.szitu.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "http://www.szitu.edu.cn/",
   "lists": [],
@@ -804,7 +804,7 @@
   "home": "https://www.wxcu.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "https://www.wxcu.edu.cn/",
   "lists": [],
@@ -959,7 +959,7 @@
   "home": "https://www.szetop.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "https://www.szetop.edu.cn/",
   "lists": [],
@@ -1020,7 +1020,7 @@
   "home": "http://www.wsoc.edu.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "http://www.wsoc.edu.cn/",
   "lists": [],
@@ -1043,7 +1043,7 @@
   "home": "https://www.njjku.com/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "https://www.njjku.com/",
   "lists": [],
@@ -1053,7 +1053,7 @@
   "home": "http://www.czjdu.com/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "http://www.czjdu.com/",
   "lists": [],
@@ -1218,7 +1218,7 @@
   "home": "https://www.zdct.cn/",
   "home_failed": false,
   "last_status": "warn",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "note": "官网已验证",
   "configured_home": "https://www.zdct.cn/",
   "lists": [],
@@ -1310,7 +1310,7 @@
  },
  "南京航空航天大学": {
   "home": "https://www.nuaa.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.nuaa.edu.cn/",
@@ -1377,7 +1377,7 @@
  },
  "南京邮电大学": {
   "home": "https://www.njupt.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.njupt.edu.cn/",
@@ -1417,7 +1417,7 @@
  },
  "南京财经大学": {
   "home": "https://www.nufe.edu.cn/",
-  "discovered": "2000-01-01",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.nufe.edu.cn/",
@@ -1431,7 +1431,7 @@
   "manual_lists": [
    "https://rsc.nufe.edu.cn/zpxx.htm"
   ],
-  "last_status": "warn"
+  "last_status": "ok"
  },
  "南京医科大学": {
   "home": "https://www.njmu.edu.cn/",
@@ -1492,7 +1492,7 @@
  },
  "南京工程学院": {
   "home": "https://www.njit.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.njit.edu.cn/",
@@ -1568,7 +1568,7 @@
  },
  "南京传媒学院": {
   "home": "https://www.cucn.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.cucn.edu.cn/",
@@ -1622,7 +1622,7 @@
  },
  "南京工业大学浦江学院": {
   "home": "https://www.njpji.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.njpji.cn/",
@@ -1647,7 +1647,7 @@
  },
  "三江学院": {
   "home": "https://www.sju.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.sju.edu.cn/",
@@ -1748,7 +1748,7 @@
  },
  "中国矿业大学徐海学院": {
   "home": "https://xhxy.cumt.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://xhxy.cumt.edu.cn/",
@@ -1773,8 +1773,8 @@
  },
  "徐州工程学院": {
   "home": "https://www.xzit.edu.cn/",
-  "discovered": "2000-01-01",
-  "home_failed": true,
+  "discovered": "2026-12-13",
+  "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.xzit.edu.cn/",
   "lists": [
@@ -1783,11 +1783,11 @@
    "https://xxgk.xzit.edu.cn/"
   ],
   "manual_lists": [],
-  "last_status": "error"
+  "last_status": "ok"
  },
  "江苏理工学院": {
   "home": "http://www.jstu.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.jstu.edu.cn/",
@@ -1919,7 +1919,7 @@
  },
  "苏州城市学院": {
   "home": "https://www.szcu.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.szcu.edu.cn/",
@@ -1929,7 +1929,7 @@
  },
  "江苏科技大学苏州理工学院": {
   "home": "https://justsit.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://justsit.edu.cn/",
@@ -2073,7 +2073,7 @@
  },
  "南京邮电大学通达学院": {
   "home": "https://www.nytdc.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.nytdc.edu.cn/",
@@ -2215,7 +2215,7 @@
  },
  "南京师范大学泰州学院": {
   "home": "https://www.nnutc.edu.cn/",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-13",
   "home_failed": false,
   "note": "官网已验证",
   "configured_home": "https://www.nnutc.edu.cn/",
