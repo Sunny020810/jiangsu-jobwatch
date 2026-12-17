@@ -18522,7 +18522,8 @@
   "needs_manual": false,
   "alt_urls": [
    "https://rsc.szcu.edu.cn/2026/0915/c342a94415/page.htm",
-   "https://rsc.szcu.edu.cn/2026/0915/c3413a93256/page.htm"
+   "https://rsc.szcu.edu.cn/2026/0915/c3413a93256/page.htm",
+   "https://xxgk.szcu.edu.cn/2026/0915/c375a93255/page.htm"
   ]
  },
  {
@@ -18599,7 +18600,10 @@
   "counselor": false,
   "snippets": [],
   "rows": [],
-  "needs_manual": true
+  "needs_manual": true,
+  "alt_urls": [
+   "https://xxgk.szcu.edu.cn/2026/0727/c375a92187/page.htm"
+  ]
  },
  {
   "title": "苏州城市学院2026年公开招聘工作人员报名费退费通知",
@@ -28051,5 +28055,235 @@
   "snippets": [],
   "rows": [],
   "needs_manual": false
+ },
+ {
+  "title": "招聘公告YJGC202608301前沿科学学院特任助理研究员",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261217/i433952.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-17",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "关于中国国际大学生创新大赛（2026）总决赛职教赛道项目校内遴选结果公示 2026-12-17",
+  "url": "https://www.szitu.edu.cn/detail/11937",
+  "source": "官网·苏州信息职业技术学院",
+  "school": "苏州信息职业技术学院",
+  "city": "苏州",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "苏州信息职业技术学院"
+  ],
+  "pub_date": "2026-12-17",
+  "first_seen": "2026-12-17",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "岗位设置管理与聘用办法（校内公开）",
+  "url": "https://xxgk.szcu.edu.cn/gwszglypybf/list.htm",
+  "source": "官网·苏州城市学院",
+  "school": "苏州城市学院",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "苏州城市学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-17",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "校内中层干部任免及人员招聘（校内公开）",
+  "url": "https://xxgk.szcu.edu.cn/xnzcgbrm/list.htm",
+  "source": "官网·苏州城市学院",
+  "school": "苏州城市学院",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "苏州城市学院"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-17",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "高层次及紧缺人才公开招聘面试及总成绩公示 （2026年下半年第二批次）",
+  "url": "https://www.jssvc.edu.cn/xxgg/202611/t20261116_607786.shtml",
+  "source": "官网·苏州职业技术大学",
+  "school": "苏州职业技术大学",
+  "city": "苏州",
+  "stype": "职业本科",
+  "deadline": null,
+  "schools": [
+   "苏州职业技术大学"
+  ],
+  "pub_date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学物理学院（龚彦晓课题组）2026年12月招聘1名博士后公告（YJ20260430）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/453398.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-24",
+  "schools": [
+   "南京大学",
+   "南京中医药大学"
+  ],
+  "pub_date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学物理学院（缪峰课题组）2026年12月招聘1名博士后公告（YJ20260431）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/453397.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-24",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "高层管理岗招聘演艺演出岗招聘视觉/交互设计岗招聘技术管理岗招聘环保检测与环境评价专业人员岗招聘投融资岗招聘保险岗招聘其他金融岗招聘工程管理与质量安防岗招聘企业类高层次人才招聘黑龙江招聘江苏招聘广东招聘长春招聘徐州招聘杭州招聘温州招聘湖州招聘"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学应天实验室2026年12月招聘技术人员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/453594.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-26",
+  "schools": [
+   "南京大学",
+   "南京航空航天大学"
+  ],
+  "pub_date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "猎头顾问招聘设计排版印刷岗招聘其他编辑出版岗招聘技术管理岗招聘通信工程师/专业人员岗招聘生物工程/生物制药专业人员岗招聘金融产品岗招聘家政婚庆美容相关岗招聘其他生活服务岗招聘安徽招聘湖南招聘云南招聘呼和浩特招聘厦门招聘青岛招聘烟台招聘宜昌招"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京邮电大学2026年面向社会公开招聘工作人员（人事代理）公告（第八批）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/453538.html",
+  "source": "高校人才网-江苏",
+  "school": "南京邮电大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-29",
+  "schools": [
+   "南京邮电大学"
+  ],
+  "pub_date": "2026-12-16",
+  "first_seen": "2026-12-17",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」",
+   "附件未能自动解析：南京邮电大学2026年面向社会公开招聘工作人员（人事代理）岗：下载失败（ConnectionError: HTTPConnectionPool(host='rsc.njupt.edu.cn', port=80): Max retries exceeded with url: /_upload/article/files/3b/88/52b3755c44f9b70992c3f3d53f15/6eee384c-3d44-4aec-bfae-f7485c43a6f9.xlsx (Caused by NewConnectionError(\"HTTPConnection(host='rsc.njupt.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))）；南京邮电大学2026年度人事代理应聘人员报名表.doc：下载失败（ConnectionError: HTTPConnectionPool(host='rsc.njupt.edu.cn', port=80): Max retries exceeded with url: /_upload/article/files/3b/88/52b3755c44f9b70992c3f3d53f15/7582ad29-0b71-4b19-8d49-301be2b572d9.doc (Caused by NewConnectionError(\"HTTPConnection(host='rsc.njupt.edu.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable\"))）"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "/专业人员岗招聘设备管理专业人员岗招聘轨道交通专业人员岗招聘材料工程师/专业人员岗招聘医疗器械研发岗招聘银行岗招聘互联网金融岗招聘建筑行业招投标岗招聘天津招聘吉林招聘上海招聘浙江招聘贵州招聘常州招聘南通招聘泰州招聘洛阳招聘长沙招聘湛江招聘南"
+  ],
+  "rows": [],
+  "needs_manual": true
  }
 ]
