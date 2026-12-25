@@ -1,13 +1,15 @@
 # 江苏高校招聘日报（金融硕士及高校辅导员）
 
-更新时间：2026-12-25 08:09（北京时间）　·　展示近 60 天公告　·　🆕 = 本次新发现
+更新时间：2026-12-26 07:55（北京时间）　·　展示近 60 天公告　·　🆕 = 本次新发现
 
-**本次新增**：重点 0　可能 4　其他 16　进展 7
+**本次新增**：重点 2　可能 14　其他 7　进展 2
 
-## 🔴 重点：金融对口（60）
+## 🔴 重点：金融对口（62）
 
 | 发布 | 学校 | 公告 | 说明 |
 |---|---|---|---|
+| 2026-12-24 | 东南大学 | 🆕 [东南大学发展规划与学科建设处2026年招聘1名派遣制岗位人员公告](https://www.gaoxiaojob.com/announcement/detail/455528.html) | 报名截止 2027-01-25；正文提到「金融」 |
+| 2026-12-24 | 江苏大学 等2所 | 🆕 [江苏大学附属医院2027年公开招聘53名编外工作人员公告](https://www.gaoxiaojob.com/announcement/detail/455628.html) | 报名截止 2027-01-04；正文提到「金融」；附件未能自动解析：江苏大学附属医院 2027 年公开招聘编外工作人员岗位表 .：下载失败（FetchError: HTTP 403）；⚠️需人工查看 |
 | 2026-12-23 | 南京大学 | [南京大学终身教育学院2026年招聘助理公告（XZ2026-456）](https://www.gaoxiaojob.com/announcement/detail/455237.html) | 报名截止 2027-01-10；正文提到「金融」 |
 | 2026-12-23 | 南京大学 等2所 | [南京大学先进制造学院2026年12月招聘科研人员公告（SZXZ2026-105）](https://www.gaoxiaojob.com/announcement/detail/455093.html) | 报名截止 2026-12-28；正文提到「金融」 |
 | 2026-12-23 | 南京医科大学 | [南京医科大学附属明基医院（南京明基医院）护理部2026年公开招聘3名护理中高层管理人才公告](https://www.gaoxiaojob.com/announcement/detail/455236.html) | 正文提到「金融」 |
@@ -69,16 +71,30 @@
 | 2026-10-30 | 南京大学 | [南京大学2026年校聘岗位公开招聘公告（三）](https://rczp.nju.edu.cn//glgwjqt/xpryjqt/xpryjqtzpgs/20261028/i427759.html) | 报名截止 2027-07-31；【对口】财务管理岗 专业:财务财会、经济类相关专业 学历:硕士研究生及以上 人数:1；岗位表中有金融对口岗位 |
 | 2026-10-30 | 南京农业大学 | [2026.10.30 关于组织我校教师申报三亚崖州湾科技城高层次人才认定工作的通知](https://www.njau.edu.cn/2026/1030/c1095a143044/page.htm) | 正文提到「证券」 |
 
-## 🟡 可能符合，建议查看（204）
+## 🟡 可能符合，建议查看（217）
 
 | 发布 | 学校 | 公告 | 说明 |
 |---|---|---|---|
 | 2027-08-31 | 无锡职业技术大学 | [无锡职业技术大学2026年长期公开招聘高层次人才公告](https://www.wxit.edu.cn/info/1029/176831.htm) | 提到相近专业「审计」；正文提到附件/岗位表，但没抓到附件；⚠️需人工查看 |
 | 2026-12-31 | 江苏工程职业技术学院 | [江苏工程职业技术学院2026年公开招聘高层次人才公告-江苏工程职业技术学院人事处](https://rsc.jcet.edu.cn:443/info/1251/2419.htm) | 报名截止 2026-05-25；【可能】经济管理学院专任教师 专业:会计学、税务、会计、金融、金融学、审计、会计与金融 学历:博士研究生 博士 人数:1；专业含「金融」但仅招博士 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告BW20261215电子科学与工程学院助理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434345.html) | 报名截止 2026-12-24；提到相近专业「统计」 |
-| 2026-12-24 | 南京财经大学 | 🆕 [〖南京日报〗从“毕业冲刺”到全程“陪跑” 用人单位招聘窗口前移 高校就业服务全链条护航-南京财经大学](https://www.nufe.edu.cn/info/1060/23474.htm) | 提到金融，但似乎只招博士 |
-| 2026-12-24 | 东南大学成贤学院 | 🆕 [江苏省人力资源和社会保障厅 公开招聘公告 东南大学成贤学院公开招聘人员公告](http://jshrss.jiangsu.gov.cn/art/2026/12/24/art_93852_11879127.html) | 报名截止 2026-01-23；【可能】专任教师 专业:供应链管理相关专业 学历:硕士研究生及以上 人数:1.0；备注/其他条件提到「金融」 |
-| 2026-12-24 | 江苏财经职业技术学院 | 🆕 [2026年公开招聘合同制专业技术人员试讲安排的通知](https://rsc.jscj.edu.cn/2026/1224/c1968a89354/page.htm) | 附件未能自动解析：附件2：各岗位参考教材扫描件.zip：下载失败（FetchError: 文件过大（>15MB））；⚠️需人工查看 |
+| 未知 | 南京大学 | 🆕 [南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260657）](https://www.gaoxiaojob.com/announcement/detail/455579.html) | 提到相近专业「经济学」 |
+| 未知 | 南京大学 | 🆕 [南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260658）](https://www.gaoxiaojob.com/announcement/detail/455580.html) | 提到相近专业「经济学」 |
+| 未知 | 南京大学 | 🆕 [南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260659）](https://www.gaoxiaojob.com/announcement/detail/455581.html) | 提到相近专业「经济学」 |
+| 未知 | 南京大学 | 🆕 [南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260660）](https://www.gaoxiaojob.com/announcement/detail/455433.html) | 提到相近专业「经济学」 |
+| 2026-12-25 | 南京林业大学 | 🆕 [南京林业大学诚聘海内外水杉学者和水杉英才-人才招聘-人事处](http://renshi.njfu.edu.cn//rczp/20261225/i369890.html) | 【可能】经济管理学院 专业:经济管理学院 1203 农林经济管理（林业经济管理、农业经济管理）、 1201  学历:经济管理学院 人数:经济管理学院；专业含「金融」但仅招博士 |
+| 2026-12-25 | 苏州大学 | 🆕 [苏州大学2027年公开招聘专职辅导员公告](https://rsc.suda.edu.cn/25/24/c27048a730404/pagem.htm) | 报名截止 2026-12-25；【可能】专职辅导员岗（男） 专业:不限 学历:硕士研究生及以上 具有相应学位 人数:12；【可能】专职辅导员岗（女） 专业:不限 学历:硕士研究生及以上 具有相应学位 人数:8；专业不限 |
+| 2026-12-25 | 东南大学 | 🆕 [东南大学药学院2026年招聘1名派遣制岗位人员公告](https://www.gaoxiaojob.com/announcement/detail/455798.html) | 报名截止 2027-01-08；【可能】行政助理 面议 江苏南京 硕士研究生 专业:基础医学,临床医学,口腔医学,公共卫生与预防医学,中医学,中西医结合,药学,中药 学历:行政助理 面议 江苏南京 硕士研究生 基；相近专业「经济」 |
+| 2026-12-25 | 东南大学成贤学院 | 🆕 [东南大学成贤学院2026年12月公开招聘专任教师岗位公告](http://cxxy.seu.edu.cn/2026/1225/c93a64071/page.htm) | 报名截止 2027-01-23；【可能】专任教师 专业:供应链管理相关专业 学历:硕士研究生及以上 人数:1.0；备注/其他条件提到「金融」 |
+| 2026-12-25 | 南京传媒学院 等3所 | 🆕 [南京传媒学院2027年财务处岗位招聘公告](https://www.gaoxiaojob.com/announcement/detail/455697.html) | 报名截止 2027-01-10；【可能】财务处审核会计 面议 江苏南京 硕士研究生 专业:工商管理 学历:财务处审核会计 面议 江苏南京 硕士研究；相近专业「工商管理」 |
+| 2026-12-24 | 南京大学 等2所 | 🆕 [南京大学类脑智能研究院2026年招聘1名博士后研究员](https://www.gaoxiaojob.com/announcement/detail/455539.html) | 报名截止 2027-06-22；提到相近专业「经济学」 |
+| 2026-12-24 | 南京大学 等2所 | 🆕 [南京大学现代生物研究院2026年12月招聘助理公告（BW20261214）](https://www.gaoxiaojob.com/announcement/detail/455351.html) | 报名截止 2026-12-31；提到相近专业「经济学」 |
+| 2026-12-24 | 南京大学 等2所 | 🆕 [南京大学集成电路学院王志敏课题组2026年招聘1名特任研究员公告（SZYJ20260063）](https://www.gaoxiaojob.com/announcement/detail/455352.html) | 报名截止 2027-01-04；提到相近专业「经济学」 |
+| 2026-12-24 | 苏州大学 | 🆕 [苏州大学2026年12月公开招聘8名科研助理公告](https://www.gaoxiaojob.com/announcement/detail/455563.html) | 报名截止 2026-12-31；提到相近专业「经济学」；附件未能自动解析：苏州大学科研助理招聘岗位表 .xlsx：下载失败（FetchError: HTTP 404）；⚠️需人工查看 |
+| 2026-12-24 | 徐州医科大学 | 🆕 [徐州医科大学2027年公开招聘专职辅导员公告](https://www.gaoxiaojob.com/announcement/detail/455355.html) | 报名截止 2026-12-29；【可能】专职辅导员1 面议 江苏徐州 博士研究生 专业:专业不限 学历:专职辅导员1 面议 江苏徐州 博士研究生；【可能】专职辅导员2 面议 江苏徐州 硕士研究生 专业:专业不限 学历:专职辅导员2 面议 江苏徐州 硕士研究生；【可能】专职辅导员3 面议 江苏徐州 硕士研究生 专业:专业不限 学历:专职辅导员3 面议 江苏徐州 硕士研究生；【可能】专职辅导员 专业:不限 学历:硕士研究生及以上 具有相应学位 人数:4；……另有 1 个相关岗位；专业不限 |
+| 2026-12-24 | 南京大学 | [招聘公告BW20261215电子科学与工程学院助理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434345.html) | 报名截止 2026-12-24；提到相近专业「统计」 |
+| 2026-12-24 | 南京财经大学 | [〖南京日报〗从“毕业冲刺”到全程“陪跑” 用人单位招聘窗口前移 高校就业服务全链条护航-南京财经大学](https://www.nufe.edu.cn/info/1060/23474.htm) | 提到金融，但似乎只招博士 |
+| 2026-12-24 | 东南大学成贤学院 | [江苏省人力资源和社会保障厅 公开招聘公告 东南大学成贤学院公开招聘人员公告](http://jshrss.jiangsu.gov.cn/art/2026/12/24/art_93852_11879127.html) | 报名截止 2026-01-23；【可能】专任教师 专业:供应链管理相关专业 学历:硕士研究生及以上 人数:1.0；备注/其他条件提到「金融」 |
+| 2026-12-24 | 江苏财经职业技术学院 | [2026年公开招聘合同制专业技术人员试讲安排的通知](https://rsc.jscj.edu.cn/2026/1224/c1968a89354/page.htm) | 附件未能自动解析：附件2：各岗位参考教材扫描件.zip：下载失败（FetchError: 文件过大（>15MB））；⚠️需人工查看 |
 | 2026-12-23 | 南京大学 等3所 | [南京大学医学院附属鼓楼医院2026年招聘感染性疾病科博士后](https://www.gaoxiaojob.com/announcement/detail/455136.html) | 提到相近专业「经济学」 |
 | 未知 | 南京大学 | [南京大学能源与资源学院（吕光鑫课题组）2026年12月招聘1名博士后公告（SZYJ20260011）](https://www.gaoxiaojob.com/announcement/detail/454733.html) | 提到相近专业「经济学」 |
 | 2026-12-22 | 南京大学 | [招聘公告XZ2026-456终身教育学院助理](https://rczp.nju.edu.cn//glgwjqt/20261222/i434228.html) | 报名截止 2026-12-22；有专业不限的岗位 |
@@ -276,29 +292,35 @@
 | 2026-11-04 | 中国矿业大学 | [中国矿业大学2026年博士后招聘启事](https://hr.cumt.edu.cn/info/1036/4371.htm) | 提到相近专业「经济」 |
 | 2026-11-04 | 苏州健雄职业技术学院 等2所 | [苏州健雄职业技术学院2026年长期公开招聘博士研究生教师公告](https://www.gaoxiaojob.com/announcement/detail/383598.html) | 报名截止 2026-12-31；【可能】专业带头人 专业:财务财会类、公共管理类、工商管理类、商务贸易类、经济类、统计类 学历:博士研究生 人数:1；【可能】专任教师 专业:财务财会类、公共管理类、工商管理类、商务贸易类、经济类、统计类 学历:博士研究生 人数:5；【可能】专业带头人Z04-经济管理学院 面议 江苏苏州 博士研究生 专业:理论经济学,应用经济学,统计学,工商管理,公共管理学,数字经济,金融学 学历:专业带头人Z04-经济管理学院 面议 江；【可能】专任教师B06-经济管理学院 面议 江苏苏州 博士研究生 专业:理论经济学,应用经济学,统计学,工商管理,公共管理学,数字经济,金融 |
 | 2026-10-30 | 待确认 | [江苏省淮安市华丰职业技术学校2026年公开招聘1名紧缺电梯专业教师公告](https://www.gaoxiaojob.com/announcement/detail/441820.html) | 提到相近专业「经济学」 |
-| 2026-10-26 | 南京信息职业技术学院 | [南京信息职业技术学院2026年公开招聘工作人员（第一批）拟聘用人员名单公示](https://www.njcit.cn/2026/1026/c11a165323/page.htm) | 提到相近专业「工商管理」 |
 
-## ⚪ 其他招聘公告（全部列出，防止漏掉）（375）
+## ⚪ 其他招聘公告（全部列出，防止漏掉）（381）
 
 | 发布 | 学校 | 公告 | 说明 |
 |---|---|---|---|
 | 2026-12-31 | 江苏大学 | [21 2026-04 江苏大学2026年公开招聘专任教师公告 江苏大学是省教育厅主管的全额拨款事业单位，位于江苏省镇江市京口区学府路301号。为更好地选拔优秀适岗人才，充实人才队伍，优化师资结构，江苏大学现面向社会公开招聘优秀人才。根据《江苏省事业单位公开招聘人员办法》等规定，现将有关事项公告如下：一、报考条件（一）具有...](https://www.ujs.edu.cn/info/1093/211052.htm) | 报名截止 2026-04-21 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告YJ20260660新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434334.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告YJ20260659新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434336.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告YJ20260657新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434333.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告YJ20260658新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434335.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告BW20261214现代生物研究院助理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434347.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告BW20261216智能科学与技术学院技术管理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434343.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告XZ2026-458化学学院科研人员](https://rczp.nju.edu.cn//glgwjqt/20261224/i434341.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告SZYJ20260070集成电路学院特任研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434330.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告SZYJ20260063集成电路学院特任研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434331.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 南京大学 | 🆕 [招聘公告XZ2026-459化学学院保洁员](https://rczp.nju.edu.cn//glgwjqt/20261224/i434339.html) | 报名截止 2026-12-24 |
-| 2026-12-24 | 东南大学 | 🆕 [【劳务派遣】东南大学药学院派遣制岗位招聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595127/page.htm) | 报名截止 2027-01-08 |
-| 2026-12-24 | 东南大学 | 🆕 [【劳务派遣】东南大学发展规划与学科建设处派遣制岗位招聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595126/page.htm) | 报名截止 2027-01-25 |
-| 2026-12-24 | 南京审计大学金审学院 | 🆕 [2026-12-24 郑州升达经贸管理学院会计学院来我校审计学院调研交流 12月22日下午，郑州升达经贸管理学院会计学院院长王宝庆教授一行7人来访我校，与审计学院开展调研交流。审计学院院长仲怀公教授主持活动，学校高质量发展专家咨询委员会专家、审计学院全体中层干部、各系主任及教师参加座谈。座谈会现场双向介绍，互学互鉴。仲怀公院长代表审计学院对来访一行表示热烈欢迎。她围绕学院发展历程、办学特色、专业优势、师资队伍与实践教学基地建设等方面作了详细介绍，并结合学校长远发展目标，阐述了审计学院在数智化审计方向培育、课岗赛证融通和校企协同育人等方面的思路与举措。王宝庆院长对审计学院的热情接待表示感谢，并介绍了此次调研交流的目的，希望通过实地走访、座谈交流，拓宽办学思路、借鉴先进办学经验，进一步提升学科建设水平与人才培养质量。审计学院院长仲怀公教授郑州升达经贸管理学院会计学院院长王宝庆教授聚焦主题，切磋琢磨。座谈会上，双方专家、教师围绕应用型人才培养、产教融合建设、微专业建设三个方面深入交换意见。在应用型人才培养方面，重点交流了审计专业人才培养方案动态优化、数智化审计特色方向建设、课岗赛证融通实施路径、校企协同育人机制，以及校外实践教学基地的建设；在产教融合建设方面，围绕](https://www.naujsc.edu.cn/2026/1224/c677a26002/page.htm) |  |
-| 2026-12-24 | 东南大学 | 🆕 [【校内选聘】东南大学药学院管理岗校内选聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595161/page.htm) |  |
-| 2026-12-24 | 徐州医科大学 | 🆕 [徐州医科大学举办第九届海内外高层次人才学术交流会](https://www.xzhmu.edu.cn/info/1004/8298.htm) |  |
-| 2026-12-23 | 常州纺织服装职业技术学院 | 🆕 [23 12/2026 马克思主义学院召开"深化改革守正创新 切实提高思政课实效性"集体备课会 12月22日，马克思主义学院在5507-7会议室以“深化改革守正创新 切实提高思政课实效性”为主题召开集体备课会。学校党委副书记、院长马昀出席并讲话，全体思政课教师参加会议。会议由马克思主义学院院长陈利主持。会上，教学展示活动获奖教师万爱雯、严晨晖结合备赛经历作交流发言。各教研室围绕思政课实效性提升，亮出特色做法。《思想道德与法治》课教研室构建“四部书香·薪火相传”育人链条，建设“AI+”课程；《毛泽东思想和中国特色社会主义理论体系概论》课教研室系统推进内容重构、方法革新、实践育人、评价机制、师资保障改革；《形势与政策》课教研室突出时效性，推动中央最新精神及时融入教学；《习近平新时代中国特色社](https://www.cztgi.edu.cn/2026/1222/c898a91928/page.htm) |  |
+| 2026-12-25 | 南京大学 | 🆕 [招聘公告YJ20260287建筑与城市规划学院博士后](https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261225/i434432.html) | 报名截止 2026-12-25 |
+| 2026-12-25 | 南京大学 | 🆕 [招聘公告XZ2026-462化学学院秘书](https://rczp.nju.edu.cn//glgwjqt/20261225/i434426.html) | 报名截止 2026-12-25 |
+| 2026-12-25 | 南京工程学院 | 🆕 [校领导到马克思主义学院调研并召开现场办公会 12月24日上午，党委书记谢永华，党委副书记、校长张仰飞，党委常委、副校长朱松青到马克思主义学院调研并召开现场办公会，就进一步加强马克思主义学院建设和思政课建设进行工作指导。学校相关职能部门负责人，马克思主义学院领导班子成员、教研室主任、党支部书记、学科骨干教师参加会议。会上，马克思主义学院负责人汇报了学院党建、师资队伍、思政课建设、学科建设等方面工作情况，并对照省高校示范马克思主义学院建设标准，进一步明确努力方向。相关职能部门围绕支持学院学科交叉融合、师资引育、人才培养等方面... 2026.12.25](https://www.njit.edu.cn/info/1154/28439.htm) |  |
+| 2026-12-25 | 正德职业技术学院 | 🆕 [正德职业技术学院公开招聘教师公告](https://www.zdxy.cn/contents/1474/23665.html) | 报名截止 2027-01-03 |
+| 2026-12-25 | 江苏理工学院 | 🆕 [江苏理工学院与武进万岁山签约成立万岁山武进文旅学院 本报讯（通讯员 叶帅 赵良成 许琳）12月17日，江苏理工学院文旅学院与常州武丰文旅有限责任公司（武进万岁山）举行校企合作签约仪式，万岁山武进文旅学院正式揭牌。 武进万岁山项目以“本土文脉为根、外来经验为器”，借鉴河南万岁山实景演艺、街区互动、沉浸式体验经验，立足淹城春秋历史与太湖湾生态底色，把常州人文底蕴转化为文旅场景。武丰文旅4位高管受聘为江苏理工学院特聘教师，打通行业专家进课堂通道，推动行业实践资源反哺专业教学。 据介绍，双方将围绕共建产业学院、实习就业基地、师资互培互聘、景区创新中心、运营与NPC研究等开展合作，推动课程教学与景区运营紧密结合，以订单式、项目化培养为景区输送人才。双方还将共建NPC微专业，探索开设青年夜校，联合研究NPC职业标准，推动NPC岗位规范化、职业化发展。 江苏教育报：江苏理工学院与武进万岁山签约成立万岁山武进文旅学院 2026.12.25](http://www.jstu.edu.cn/2026/1225/c7728a221359/page.htm) |  |
+| 2026-12-25 | 南京审计大学金审学院 | 🆕 [2026-12-25 洞察智慧财务实践 深耕校企定向育才 ——“箭鹿·智能会计班”开展专题学习暨第二次主题班会 为深入推进产教融合、校企协同育人，推动企业优质资源融入人才培养全过程，进一步增强人才培养与财经行业发展、企业实际需求的契合度，12月23日，会计学院“箭鹿·智能会计班”组织开展专题学习暨第二次主题班会。活动通过聆听企业专家讲座、开展专题学习交流和召开主题班会等形式，引导学生深化行业实践认知，明确专业学习与职业发展方向。在企业专家专题讲座中，专家以“让数据说话，让未来可预见，让洞察创造价值——人工智能驱动的管理会计最佳实践”为题，围绕财务数字化转型、管理会计报告、智能预算管理和人工智能辅助决策等内容，结合真实企业案例，深入解读数智技术对企业财务管理模式及财会人才能力需求带来的深刻变化，引导学生从企业经营与价值创造的视角深化专业认知，进一步理解数据分析、业务理解、技术应用与专业判断在企业财会实践中的重要作用。专题讲座结束后，箭鹿班在C西506开展专题学习与交流。班主任刘润宇、辅导员张岚结合智慧财务发展趋势和箭鹿班人才培养目标，围绕企业岗位需求、专业能力培养和职业发展等内容开展交流，引导学生将企业经营实践认知与自身专业学习、能力提升相结合，进一步明确学习目标与职业发展方向。随后，箭鹿班召开以](https://www.naujsc.edu.cn/2026/1224/c677a26011/page.htm) |  |
+| 2026-12-25 | 东南大学成贤学院 | 🆕 [东南大学成贤学院2026年12月公开招聘专业技术岗位公告](http://cxxy.seu.edu.cn/2026/1225/c93a64073/page.htm) | 报名截止 2027-01-06 |
+| 2026-12-24 | 南京大学 | [招聘公告YJ20260660新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434334.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告YJ20260659新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434336.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告YJ20260657新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434333.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告YJ20260658新闻传播学院特任助理研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434335.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告BW20261214现代生物研究院助理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434347.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告BW20261216智能科学与技术学院技术管理](https://rczp.nju.edu.cn//glgwjqt/20261224/i434343.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告XZ2026-458化学学院科研人员](https://rczp.nju.edu.cn//glgwjqt/20261224/i434341.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告SZYJ20260070集成电路学院特任研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434330.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告SZYJ20260063集成电路学院特任研究员](https://rczp.nju.edu.cn//yjxlhbsh/trxl/trxlgwlb/20261224/i434331.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 南京大学 | [招聘公告XZ2026-459化学学院保洁员](https://rczp.nju.edu.cn//glgwjqt/20261224/i434339.html) | 报名截止 2026-12-24 |
+| 2026-12-24 | 东南大学 | [【劳务派遣】东南大学药学院派遣制岗位招聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595127/page.htm) | 报名截止 2027-01-08 |
+| 2026-12-24 | 东南大学 | [【劳务派遣】东南大学发展规划与学科建设处派遣制岗位招聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595126/page.htm) | 报名截止 2027-01-25 |
+| 2026-12-24 | 南京审计大学金审学院 | [2026-12-24 郑州升达经贸管理学院会计学院来我校审计学院调研交流 12月22日下午，郑州升达经贸管理学院会计学院院长王宝庆教授一行7人来访我校，与审计学院开展调研交流。审计学院院长仲怀公教授主持活动，学校高质量发展专家咨询委员会专家、审计学院全体中层干部、各系主任及教师参加座谈。座谈会现场双向介绍，互学互鉴。仲怀公院长代表审计学院对来访一行表示热烈欢迎。她围绕学院发展历程、办学特色、专业优势、师资队伍与实践教学基地建设等方面作了详细介绍，并结合学校长远发展目标，阐述了审计学院在数智化审计方向培育、课岗赛证融通和校企协同育人等方面的思路与举措。王宝庆院长对审计学院的热情接待表示感谢，并介绍了此次调研交流的目的，希望通过实地走访、座谈交流，拓宽办学思路、借鉴先进办学经验，进一步提升学科建设水平与人才培养质量。审计学院院长仲怀公教授郑州升达经贸管理学院会计学院院长王宝庆教授聚焦主题，切磋琢磨。座谈会上，双方专家、教师围绕应用型人才培养、产教融合建设、微专业建设三个方面深入交换意见。在应用型人才培养方面，重点交流了审计专业人才培养方案动态优化、数智化审计特色方向建设、课岗赛证融通实施路径、校企协同育人机制，以及校外实践教学基地的建设；在产教融合建设方面，围绕](https://www.naujsc.edu.cn/2026/1224/c677a26002/page.htm) |  |
+| 2026-12-24 | 东南大学 | [【校内选聘】东南大学药学院管理岗校内选聘公告](https://rsc.seu.edu.cn/2026/1224/c54532a595161/page.htm) |  |
+| 2026-12-24 | 徐州医科大学 | [徐州医科大学举办第九届海内外高层次人才学术交流会](https://www.xzhmu.edu.cn/info/1004/8298.htm) |  |
+| 2026-12-23 | 常州纺织服装职业技术学院 | [23 12/2026 马克思主义学院召开"深化改革守正创新 切实提高思政课实效性"集体备课会 12月22日，马克思主义学院在5507-7会议室以“深化改革守正创新 切实提高思政课实效性”为主题召开集体备课会。学校党委副书记、院长马昀出席并讲话，全体思政课教师参加会议。会议由马克思主义学院院长陈利主持。会上，教学展示活动获奖教师万爱雯、严晨晖结合备赛经历作交流发言。各教研室围绕思政课实效性提升，亮出特色做法。《思想道德与法治》课教研室构建“四部书香·薪火相传”育人链条，建设“AI+”课程；《毛泽东思想和中国特色社会主义理论体系概论》课教研室系统推进内容重构、方法革新、实践育人、评价机制、师资保障改革；《形势与政策》课教研室突出时效性，推动中央最新精神及时融入教学；《习近平新时代中国特色社](https://www.cztgi.edu.cn/2026/1222/c898a91928/page.htm) |  |
 | 2026-12-23 | 苏州工业职业技术学院 | [智能装备学院举办“情暖冬至 筑梦砺行”冬日送温暖暨资助宣传大使聘任活动](https://www.siit.edu.cn/2026/1223/c4324a122279/page.htm) |  |
 | 2026-12-23 | 南京财经大学 | [清风扬帆网 要闻 2026年江苏省纪委监委派驻省属高校纪检监察组公开选聘公告](https://www.jssjw.gov.cn/art/2026/12/23/art_232_115721.html) | 报名截止 2027-01-06 |
 | 2026-12-23 | 江苏农林职业技术学院 | [江苏农林职业技术学院 2026年公开招聘高层次人才公告（第二批）](https://www.gaoxiaojob.com/announcement/detail/454998.html) | 报名截止 2026-12-28 |
@@ -656,19 +678,20 @@
 | 2026-10-29 | 常州工业职业技术学院 | [常州工业职业技术学院2026年招聘劳务派遣员工公告（第二批）](http://www.ciit.edu.cn/2026/1029/c3234a145638/page.htm) | 报名截止 2026-11-04 |
 | 2026-10-28 | 江苏财会职业学院 | [江苏财会职业学院2026年公开招聘方案及岗位表](https://www.jscfa.edu.cn/xxgkw/2026/1028/c1171a42438/page.htm) |  |
 | 2026-10-28 | 江苏财会职业学院 | [江苏财会职业学院2026年公开招聘工作人员公告及岗位表](https://www.jscfa.edu.cn/xxgkw/2026/1028/c1171a42437/page.htm) |  |
-| 2026-10-26 | 泰州职业技术学院 | [泰州职业技术学院引进健身房招商公告 （2026年05号）](https://www.tzpc.edu.cn/2026/1026/c293a36171/page.htm) |  |
 
-## 🔵 招聘进展（笔试/面试/公示等）（162）
+## 🔵 招聘进展（笔试/面试/公示等）（163）
 
 | 发布 | 学校 | 公告 | 说明 |
 |---|---|---|---|
-| 未知 | 南京工业大学 | 🆕 [2026年度五级、六级职员晋升拟聘用人员公示](https://vpn.njtech.edu.cn/http/webvpn4316d2d55d852ac02ab0be466491f53c053d9b57bc3717b945dd117252d5fc5d/oa/sys/oaxxfb/detail.do?WID=95d0aefe84dc46a499e0d66f7dca2627) |  |
-| 2026-12-24 | 苏州健雄职业技术学院 | 🆕 [苏州健雄职业技术学院2027年工会会员法定节日福利遴选结果公告](https://www.csit.edu.cn/2026/1224/c18a57128/page.htm) |  |
-| 2026-12-24 | 苏州健雄职业技术学院 | 🆕 [苏州健雄职业技术学院2027年工会会员生日蛋糕福利遴选结果公告](https://www.csit.edu.cn/2026/1224/c18a57129/page.htm) |  |
-| 2026-12-24 | 南京大学 | 🆕 [南京大学关于工程管理学院招聘特任研究系列岗位人选的公示](https://rczp.nju.edu.cn//sy/gggs/zpgs/20261224/i434337.html) |  |
-| 2026-12-24 | 中国矿业大学 | 🆕 [高层次人才拟聘人选公示（2026年第6号）](https://hr.cumt.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1074&wbnewsid=4627) |  |
-| 2026-12-24 | 常州工学院 | 🆕 [2026年常州工学院公开招聘工作人员参加面试考核公告](https://rsc.czu.cn/2026/1224/c9343a181928/page.htm) |  |
-| 2026-12-24 | 连云港职业技术学院 | 🆕 [连云港职业技术学院2026年公开招聘工艺美术教师拟聘用人员名单公示](http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/792eac27-73da-4fdd-a736-2e07b43ef3d0.html) | 报名截止 2026-12-25 |
+| 未知 | 中国药科大学 | 🆕 [关于2027年“2+2”辅导员拟选聘人选的公示](http://xgc.cpu.edu.cn/cf/e1/c8725a249825/page.psp) |  |
+| 2026-12-25 | 江苏理工学院 | 🆕 [我校在江苏省第八届大学生艺术展演中获特等奖 日前，江苏省第八届大学生艺术展演活动展评结果陆续揭晓。我校师生在艺术表演、艺术作品、艺术实践工作坊和高校美育改革创新优秀成果四大类展评中表现突出，获特等奖1项、一等奖9项、二等奖12项、三等奖17项，获奖数量和层次均创历届新高，其中特等奖项目将代表江苏省参加全国竞赛。备赛工作自2024年启动，学校统筹做好赛事组织、备赛保障、排练与创作指导等工作。依托校园文化活动遴选项目和参赛梯队，作品经专家多轮辅导、校内公演，以竞赛带动美育浸润行动落地。 2026-12-25](http://xsy.jsut.edu.cn/2026/1225/c7796a221348/page.htm) |  |
+| 未知 | 南京工业大学 | [2026年度五级、六级职员晋升拟聘用人员公示](https://vpn.njtech.edu.cn/http/webvpn4316d2d55d852ac02ab0be466491f53c053d9b57bc3717b945dd117252d5fc5d/oa/sys/oaxxfb/detail.do?WID=95d0aefe84dc46a499e0d66f7dca2627) |  |
+| 2026-12-24 | 苏州健雄职业技术学院 | [苏州健雄职业技术学院2027年工会会员法定节日福利遴选结果公告](https://www.csit.edu.cn/2026/1224/c18a57128/page.htm) |  |
+| 2026-12-24 | 苏州健雄职业技术学院 | [苏州健雄职业技术学院2027年工会会员生日蛋糕福利遴选结果公告](https://www.csit.edu.cn/2026/1224/c18a57129/page.htm) |  |
+| 2026-12-24 | 南京大学 | [南京大学关于工程管理学院招聘特任研究系列岗位人选的公示](https://rczp.nju.edu.cn//sy/gggs/zpgs/20261224/i434337.html) |  |
+| 2026-12-24 | 中国矿业大学 | [高层次人才拟聘人选公示（2026年第6号）](https://hr.cumt.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1074&wbnewsid=4627) |  |
+| 2026-12-24 | 常州工学院 | [2026年常州工学院公开招聘工作人员参加面试考核公告](https://rsc.czu.cn/2026/1224/c9343a181928/page.htm) |  |
+| 2026-12-24 | 连云港职业技术学院 | [连云港职业技术学院2026年公开招聘工艺美术教师拟聘用人员名单公示](http://rsj.lyg.gov.cn/hrzxzx/sydwzp/content/792eac27-73da-4fdd-a736-2e07b43ef3d0.html) | 报名截止 2026-12-25 |
 | 未知 | 南京医科大学 等2所 | [南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才拟聘用人员名单（七）.xlsx](https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261223532375063021.xlsx) |  |
 | 2026-12-23 | 中国矿业大学 | [中国矿业大学2026年拟引进人员名单公示（第七批）](https://hr.cumt.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1025&wbnewsid=4615) |  |
 | 2026-12-23 | 江苏旅游职业学院 | [江苏旅游职业学院长期公开招聘高层次人才2026年第四次考核进入体检人员名单-人事处](http://www.jstc.edu.cn/rsc/info/1007/5352.htm) |  |
@@ -823,14 +846,13 @@
 | 2026-10-29 | 沙洲职业工学院 | [2026年沙洲职业工学院公开招聘博士（第三批）面试考生总成绩公示](https://www.szit.edu.cn/info/1111/62501.htm) |  |
 | 2026-10-28 | 江苏建筑职业技术大学 | [江苏建筑职业技术大学2026年公开招聘高层次人才名单公示（第4次）](https://www.jsjzi.edu.cn/2026/1028/c10586a158970/page.htm) |  |
 | 2026-10-27 | 南通大学杏林学院 | [关于2026年下半年高等学校教师资格认定结果的公示](https://xlxy.ntu.edu.cn/2026/1027/c3136a301259/page.htm) |  |
-| 2026-10-26 | 江苏电子信息职业学院 | [2026-10-26 江苏电子信息职业学院2026年公开招聘工作人员拟聘用人员名单公示](https://www.jsei.edu.cn/info/1060/10564.htm) | 附件未能自动解析：标识系统：下载失败（FetchError: HTTP 502）；⚠️需人工查看 |
 
 ## 🩺 抓取健康情况
 
-- 学校官网：正常 111，提示 25，异常 39（共 175 所）
-- 招聘公告补搜：有结果 0 次，确认无结果 0 次，请求失败或无法识别结果页 25 次（按引擎统计：Bing 页面无法识别 25 次、DuckDuckGo 页面无法识别 25 次）
-- 查找官网入口：有结果 0 次，确认无结果 0 次，请求失败或无法识别结果页 81 次（按引擎统计：Bing 页面无法识别 81 次、DuckDuckGo 请求失败 56 次、DuckDuckGo 页面无法识别 25 次）
-- 详情页打不开 0 次（会自动重试 3 天），附件未能解析 1 个（已标为需人工查看）
+- 学校官网：正常 112，提示 27，异常 36（共 175 所）
+- 招聘公告补搜：有结果 25 次，确认无结果 0 次，请求失败或无法识别结果页 0 次
+- 查找官网入口：有结果 77 次，确认无结果 0 次，请求失败或无法识别结果页 3 次（按引擎统计：Bing 页面无法识别 1 次、DuckDuckGo 页面无法识别 3 次）
+- 详情页打不开 0 次（会自动重试 3 天），附件未能解析 2 个（已标为需人工查看）
 
 ### 需要关注的学校
 
@@ -838,49 +860,45 @@
 
 | 学校 | 状态 | 说明 | 帮你找 |
 |---|---|---|---|
-| 苏州工艺美术职业技术学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 483；搜索也未能确认官网；栏目未能读取：FetchError: HTTP 483 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏经贸职业技术学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网；栏目未能读取：FetchError: HTTP 412 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E7%BB%8F%E8%B4%B8%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 扬州环境资源职业技术学院 | ❌ | 没有配置官网地址；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E7%8E%AF%E5%A2%83%E8%B5%84%E6%BA%90%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏联合职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.juti.cn', port=80): Max retries exceeded with url: / (Caused by  | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%81%94%E5%90%88%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 南京交通职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.njitt.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 苏州工艺美术职业技术学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 483；搜索也未能确认官网；栏目未能读取：FetchError: HTTP 483 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 连云港职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.lygtc.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E8%BF%9E%E4%BA%91%E6%B8%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏电子信息职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jsei.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E7%94%B5%E5%AD%90%E4%BF%A1%E6%81%AF%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏农牧科技职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jsahvc.edu.cn', port=80): Max retries exceeded with url: / (Caus | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%86%9C%E7%89%A7%E7%A7%91%E6%8A%80%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 南京科技职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.njpi.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E7%A7%91%E6%8A%80%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南京交通职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.njitt.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 盐城幼儿师范高等专科学校 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.yyz.edu.cn', port=80): Max retries exceeded with url: / (Caused  | [搜索](https://cn.bing.com/search?q=%E7%9B%90%E5%9F%8E%E5%B9%BC%E5%84%BF%E5%B8%88%E8%8C%83%E9%AB%98%E7%AD%89%E4%B8%93%E7%A7%91%E5%AD%A6%E6%A0%A1%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏航运职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jssc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%88%AA%E8%BF%90%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏联合职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.juti.cn', port=80): Max retries exceeded with url: / (Caused by  | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%81%94%E5%90%88%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏电子信息职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jsei.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E7%94%B5%E5%AD%90%E4%BF%A1%E6%81%AF%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京信息职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.njcit.cn', port=80): Max retries exceeded with url: / (Caused by | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%BF%A1%E6%81%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江阴职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jypc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E9%98%B4%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 徐州工业职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.xzcit.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%BE%90%E5%B7%9E%E5%B7%A5%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 常州机电职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.czimt.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E6%9C%BA%E7%94%B5%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南京科技职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.njpi.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E7%A7%91%E6%8A%80%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 无锡工艺职业技术学院 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='www.wxgyxy.cn', port=80): Max retries exceeded with url: / (Caused by | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%B7%A5%E8%89%BA%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 徐州工业职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.xzcit.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%BE%90%E5%B7%9E%E5%B7%A5%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏航运职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jssc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%88%AA%E8%BF%90%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏农牧科技职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jsahvc.edu.cn', port=80): Max retries exceeded with url: / (Caus | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%86%9C%E7%89%A7%E7%A7%91%E6%8A%80%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏城市职业学院 | ❌ | 配置的首页请求失败：ReadTimeout: HTTPConnectionPool(host='www.jscvc.cn', port=80): Read timed out. (read timeout=25)；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%9F%8E%E5%B8%82%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 南通卫生健康职业学院 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='www.nthvc.cn', port=80): Max retries exceeded with url: / (Caused by  | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E9%80%9A%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 应天职业技术学院 | ❌ | 没有配置官网地址；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%BA%94%E5%A4%A9%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 无锡商业职业技术学院 | ❌ | 配置的首页请求失败：ReadTimeout: HTTPSConnectionPool(host='www.wxic.edu.cn', port=443): Read timed out. (read timeout=25)；搜索也未能确认官 | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%95%86%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 扬州工业职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.ypi.edu.cn', port=80): Max retries exceeded with url: / (Caused  | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E5%B7%A5%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南通卫生健康职业学院 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='www.nthvc.cn', port=80): Max retries exceeded with url: / (Caused by  | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E9%80%9A%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏商贸职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jsbc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%95%86%E8%B4%B8%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 九州职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jzp.edu.cn', port=80): Max retries exceeded with url: / (Caused  | [搜索](https://cn.bing.com/search?q=%E4%B9%9D%E5%B7%9E%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏航空职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jatc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%88%AA%E7%A9%BA%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 常州幼儿师范高等专科学校 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='cyzedu.cn', port=80): Max retries exceeded with url: / (Caused by Con | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E5%B9%BC%E5%84%BF%E5%B8%88%E8%8C%83%E9%AB%98%E7%AD%89%E4%B8%93%E7%A7%91%E5%AD%A6%E6%A0%A1%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 常州铁道职业技术学院 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='www.cztdxy.cn', port=80): Max retries exceeded with url: /main.htm (C | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E9%93%81%E9%81%93%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏卫生健康职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jshvc.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 炎黄职业技术学院 | ❌ | 首页未能读取：ConnectTimeout: HTTPConnectionPool(host='www.yhjyjt.cn', port=80): Max retries exceeded with url: / (Caused by Co | [搜索](https://cn.bing.com/search?q=%E7%82%8E%E9%BB%84%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 太湖创意职业技术学院 | ❌ | 首页有响应，但未匹配到校名（标题：）；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%A4%AA%E6%B9%96%E5%88%9B%E6%84%8F%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 正德职业技术学院 | ❌ | 首页未能读取：ConnectionError: HTTPConnectionPool(host='www.zdxy.cn', port=80): Max retries exceeded with url: / (Caused by New | [搜索](https://cn.bing.com/search?q=%E6%AD%A3%E5%BE%B7%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 常州幼儿师范高等专科学校 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='cyzedu.cn', port=80): Max retries exceeded with url: / (Caused by Con | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E5%B9%BC%E5%84%BF%E5%B8%88%E8%8C%83%E9%AB%98%E7%AD%89%E4%B8%93%E7%A7%91%E5%AD%A6%E6%A0%A1%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 扬州工业职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.ypi.edu.cn', port=80): Max retries exceeded with url: / (Caused  | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E5%B7%A5%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京理工大学 | ❌ | 首页有响应，但未匹配到校名（标题：）；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 常州铁道职业技术学院 | ❌ | 配置的首页请求失败：ConnectTimeout: HTTPConnectionPool(host='www.cztdxy.cn', port=80): Max retries exceeded with url: /main.htm (C | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E9%93%81%E9%81%93%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 常州机电职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.czimt.edu.cn', port=80): Max retries exceeded with url: / (Cause | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E6%9C%BA%E7%94%B5%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京师范大学 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京大学金陵学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 403；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%87%91%E9%99%B5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 无锡太湖学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 521；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%A4%AA%E6%B9%96%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 昆山杜克大学 | ❌ | 首页有响应，但未匹配到校名（标题：Duke Kunshan University - DKU）；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%98%86%E5%B1%B1%E6%9D%9C%E5%85%8B%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 南通理工学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E9%80%9A%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 扬州大学 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 扬州大学广陵学院 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E5%A4%A7%E5%AD%A6%E5%B9%BF%E9%99%B5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 昆山登云科技职业学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.dyc.edu.cn', port=80): Max retries exceeded with url: / (Caused  | [搜索](https://cn.bing.com/search?q=%E6%98%86%E5%B1%B1%E7%99%BB%E4%BA%91%E7%A7%91%E6%8A%80%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南通理工学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.ntit.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E9%80%9A%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 扬州大学 | ❌ | 配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%89%AC%E5%B7%9E%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京中医药大学翰林学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.hlxy.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6%E7%BF%B0%E6%9E%97%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江苏航空职业技术学院 | ❌ | 配置的首页请求失败：ConnectionError: HTTPConnectionPool(host='www.jatc.edu.cn', port=80): Max retries exceeded with url: / (Caused | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E8%88%AA%E7%A9%BA%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏工程职业技术学院 | ⚠️ | 已读取 3 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%B7%A5%E7%A8%8B%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 苏州工业职业技术学院 | ⚠️ | 已读取 2 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E5%B7%A5%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 苏州信息职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E4%BF%A1%E6%81%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 江苏商贸职业学院 | ⚠️ | 已读取 1 个栏目；配置的首页请求失败：FetchError: HTTP 412；搜索也未能确认官网 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%95%86%E8%B4%B8%E8%81%8C%E4%B8%9A%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 无锡城市职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%9F%8E%E5%B8%82%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 苏州托普信息职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E6%89%98%E6%99%AE%E4%BF%A1%E6%81%AF%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 无锡南洋职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%8D%97%E6%B4%8B%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
@@ -889,39 +907,42 @@
 | 宿迁泽达职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%AE%BF%E8%BF%81%E6%B3%BD%E8%BE%BE%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京航空航天大学 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京邮电大学 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E9%82%AE%E7%94%B5%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 南京工程学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%B7%A5%E7%A8%8B%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南京中医药大学 | ⚠️ | 已读取 2 个栏目；栏目未能读取：FetchError: HTTP 403 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%B8%AD%E5%8C%BB%E8%8D%AF%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京传媒学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E4%BC%A0%E5%AA%92%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 三江学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E4%B8%89%E6%B1%9F%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 南京工程学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%B7%A5%E7%A8%8B%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京工业大学浦江学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%E6%B5%A6%E6%B1%9F%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 三江学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E4%B8%89%E6%B1%9F%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京航空航天大学金城学院 | ⚠️ | 已读取 3 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%A4%A7%E5%AD%A6%E9%87%91%E5%9F%8E%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 中国矿业大学徐海学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E7%9F%BF%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%BE%90%E6%B5%B7%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏理工学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 中国矿业大学徐海学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E7%9F%BF%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%BE%90%E6%B5%B7%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏师范大学科文学院 | ⚠️ | 已读取 2 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E7%A7%91%E6%96%87%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
-| 苏州科技大学 | ⚠️ | 已读取 3 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 江苏科技大学苏州理工学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E8%8B%8F%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E8%8B%8F%E5%B7%9E%E7%90%86%E5%B7%A5%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 苏州科技大学 | ⚠️ | 已读取 3 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E8%8B%8F%E5%B7%9E%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京邮电大学通达学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E9%82%AE%E7%94%B5%E5%A4%A7%E5%AD%A6%E9%80%9A%E8%BE%BE%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 江阴职业技术学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E6%B1%9F%E9%98%B4%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 常州大学怀德学院 | ⚠️ | 已读取 2 个栏目；栏目未能读取：未读到公告列表内容 | [搜索](https://cn.bing.com/search?q=%E5%B8%B8%E5%B7%9E%E5%A4%A7%E5%AD%A6%E6%80%80%E5%BE%B7%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 | 南京师范大学泰州学院 | ⚠️ | 首页可读，未定位到招聘栏目 | [搜索](https://cn.bing.com/search?q=%E5%8D%97%E4%BA%AC%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E6%B3%B0%E5%B7%9E%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
+| 无锡商业职业技术学院 | ⚠️ | 栏目未能读取：ReadTimeout: HTTPSConnectionPool(host='www.wxic.edu.cn', port=443): Read timed out. (read timeout=25)；栏目未能读取：Read | [搜索](https://cn.bing.com/search?q=%E6%97%A0%E9%94%A1%E5%95%86%E4%B8%9A%E8%81%8C%E4%B8%9A%E6%8A%80%E6%9C%AF%E5%AD%A6%E9%99%A2%20%E4%BA%BA%E4%BA%8B%E5%A4%84%20%E6%8B%9B%E8%81%98) |
 
 ### 汇总网站
 
 | 来源 | 状态 | 说明 |
 |---|---|---|
+| 高校人才网-江苏 | ✅ | 1 个页面，51 条相关标题 |
 | 江苏省教育厅 | ✅ | 1 个页面，1 条相关标题 |
+| 高校人才网-高校招聘 | ✅ | 1 个页面，10 条相关标题 |
 | 南京市人力资源和社会保障局 | ✅ | 4 个页面，6 条相关标题 |
-| 苏州市人力资源和社会保障局 | ✅ | 2 个页面，3 条相关标题 |
 | 江苏省人力资源和社会保障厅 | ✅ | 4 个页面，21 条相关标题 |
+| 苏州市人力资源和社会保障局 | ✅ | 3 个页面，3 条相关标题 |
 | 常州市人力资源和社会保障局 | ✅ | 1 个页面，0 条相关标题 |
 | 扬州市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
 | 泰州市人力资源和社会保障局 | ✅ | 1 个页面，0 条相关标题 |
 | 无锡市人力资源和社会保障局 | ✅ | 6 个页面，16 条相关标题 |
-| 南通市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
 | 南通市直属事业单位招录 | ❌ | FetchError: FetchError: HTTP 403 |
+| 南通市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
 | 盐城市人力资源和社会保障局 | ✅ | 3 个页面，0 条相关标题 |
+| 淮安市人力资源和社会保障局 | ✅ | 3 个页面，0 条相关标题 |
 | 连云港市人力资源和社会保障局 | ✅ | 2 个页面，12 条相关标题 |
 | 宿迁市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
-| 淮安市人力资源和社会保障局 | ✅ | 3 个页面，0 条相关标题 |
-| 高校人才网-江苏 | ❌ | FetchError: ConnectTimeout: HTTPConnectionPool(host='www.gaoxiaojob.com', port=80): Max retries exceeded with url: /column/21.html (Caused by ConnectT |
-| 高校人才网-高校招聘 | ❌ | FetchError: ConnectTimeout: HTTPConnectionPool(host='www.gaoxiaojob.com', port=80): Max retries exceeded with url: /column/1.html (Caused by ConnectTi |
-| 镇江市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
 | 徐州市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |
+| 镇江市人力资源和社会保障局 | ❌ | FetchError: 入口网站打不开，也没能自动找到 |

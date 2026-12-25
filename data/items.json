@@ -17522,7 +17522,10 @@
   "counselor": false,
   "snippets": [],
   "rows": [],
-  "needs_manual": false
+  "needs_manual": false,
+  "alt_urls": [
+   "https://xxgk.xzhmu.edu.cn/info/1063/8598.htm"
+  ]
  },
  {
   "title": "2026年11月22日 徐州医科大学2026年公开招聘体育专任教师（第二批）资格复审通过人员名单及考核通知",
@@ -31831,7 +31834,10 @@
   "counselor": false,
   "snippets": [],
   "rows": [],
-  "needs_manual": false
+  "needs_manual": false,
+  "alt_urls": [
+   "https://hr.cumt.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1074&wbnewsid=4631"
+  ]
  },
  {
   "title": "江苏旅游职业学院长期公开招聘高层次人才2026年第四次考核进入体检人员名单-人事处",
@@ -32787,6 +32793,786 @@
   "roles": [],
   "counselor": false,
   "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "招聘公告YJ20260287建筑与城市规划学院博士后",
+  "url": "https://rczp.nju.edu.cn//yjxlhbsh/trxl/bshgwlb/20261225/i434432.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-25",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "招聘公告XZ2026-462化学学院秘书",
+  "url": "https://rczp.nju.edu.cn//glgwjqt/20261225/i434426.html",
+  "source": "官网·南京大学",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-25",
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "校领导到马克思主义学院调研并召开现场办公会 12月24日上午，党委书记谢永华，党委副书记、校长张仰飞，党委常委、副校长朱松青到马克思主义学院调研并召开现场办公会，就进一步加强马克思主义学院建设和思政课建设进行工作指导。学校相关职能部门负责人，马克思主义学院领导班子成员、教研室主任、党支部书记、学科骨干教师参加会议。会上，马克思主义学院负责人汇报了学院党建、师资队伍、思政课建设、学科建设等方面工作情况，并对照省高校示范马克思主义学院建设标准，进一步明确努力方向。相关职能部门围绕支持学院学科交叉融合、师资引育、人才培养等方面... 2026.12.25",
+  "url": "https://www.njit.edu.cn/info/1154/28439.htm",
+  "source": "官网·南京工程学院",
+  "school": "南京工程学院",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京工程学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "关于2027年“2+2”辅导员拟选聘人选的公示",
+  "url": "http://xgc.cpu.edu.cn/cf/e1/c8725a249825/page.psp",
+  "source": "官网·中国药科大学",
+  "school": "中国药科大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "中国药科大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-26",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "辅导员"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "正德职业技术学院公开招聘教师公告",
+  "url": "https://www.zdxy.cn/contents/1474/23665.html",
+  "source": "官网·正德职业技术学院",
+  "school": "正德职业技术学院",
+  "city": "南京",
+  "stype": "民办专科",
+  "deadline": "2027-01-03",
+  "schools": [
+   "正德职业技术学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京林业大学诚聘海内外水杉学者和水杉英才-人才招聘-人事处",
+  "url": "http://renshi.njfu.edu.cn//rczp/20261225/i369890.html",
+  "source": "官网·南京林业大学",
+  "school": "南京林业大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京林业大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业含「金融」但仅招博士"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "南京林业大学",
+    "post": "经济管理学院",
+    "major": "经济管理学院 1203 农林经济管理（林业经济管理、农业经济管理）、 1201 管理科学与工程（大数据分析、供应链管理、系统决策与优化）、 0202 应用经济学",
+    "degree": "经济管理学院",
+    "count": "经济管理学院",
+    "reason": "专业含「金融」但仅招博士"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏理工学院与武进万岁山签约成立万岁山武进文旅学院 本报讯（通讯员 叶帅 赵良成 许琳）12月17日，江苏理工学院文旅学院与常州武丰文旅有限责任公司（武进万岁山）举行校企合作签约仪式，万岁山武进文旅学院正式揭牌。 武进万岁山项目以“本土文脉为根、外来经验为器”，借鉴河南万岁山实景演艺、街区互动、沉浸式体验经验，立足淹城春秋历史与太湖湾生态底色，把常州人文底蕴转化为文旅场景。武丰文旅4位高管受聘为江苏理工学院特聘教师，打通行业专家进课堂通道，推动行业实践资源反哺专业教学。 据介绍，双方将围绕共建产业学院、实习就业基地、师资互培互聘、景区创新中心、运营与NPC研究等开展合作，推动课程教学与景区运营紧密结合，以订单式、项目化培养为景区输送人才。双方还将共建NPC微专业，探索开设青年夜校，联合研究NPC职业标准，推动NPC岗位规范化、职业化发展。 江苏教育报：江苏理工学院与武进万岁山签约成立万岁山武进文旅学院 2026.12.25",
+  "url": "http://www.jstu.edu.cn/2026/1225/c7728a221359/page.htm",
+  "source": "官网·江苏理工学院",
+  "school": "江苏理工学院",
+  "city": "常州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "江苏理工学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "2026-12-25 洞察智慧财务实践 深耕校企定向育才 ——“箭鹿·智能会计班”开展专题学习暨第二次主题班会 为深入推进产教融合、校企协同育人，推动企业优质资源融入人才培养全过程，进一步增强人才培养与财经行业发展、企业实际需求的契合度，12月23日，会计学院“箭鹿·智能会计班”组织开展专题学习暨第二次主题班会。活动通过聆听企业专家讲座、开展专题学习交流和召开主题班会等形式，引导学生深化行业实践认知，明确专业学习与职业发展方向。在企业专家专题讲座中，专家以“让数据说话，让未来可预见，让洞察创造价值——人工智能驱动的管理会计最佳实践”为题，围绕财务数字化转型、管理会计报告、智能预算管理和人工智能辅助决策等内容，结合真实企业案例，深入解读数智技术对企业财务管理模式及财会人才能力需求带来的深刻变化，引导学生从企业经营与价值创造的视角深化专业认知，进一步理解数据分析、业务理解、技术应用与专业判断在企业财会实践中的重要作用。专题讲座结束后，箭鹿班在C西506开展专题学习与交流。班主任刘润宇、辅导员张岚结合智慧财务发展趋势和箭鹿班人才培养目标，围绕企业岗位需求、专业能力培养和职业发展等内容开展交流，引导学生将企业经营实践认知与自身专业学习、能力提升相结合，进一步明确学习目标与职业发展方向。随后，箭鹿班召开以",
+  "url": "https://www.naujsc.edu.cn/2026/1224/c677a26011/page.htm",
+  "source": "官网·南京审计大学金审学院",
+  "school": "南京审计大学金审学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": null,
+  "schools": [
+   "南京审计大学金审学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [
+   "辅导员",
+   "行政管理"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州大学2027年公开招聘专职辅导员公告",
+  "url": "https://rsc.suda.edu.cn/25/24/c27048a730404/pagem.htm",
+  "source": "官网·苏州大学",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": "2026-12-25",
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业不限"
+  ],
+  "roles": [
+   "辅导员",
+   "行政管理"
+  ],
+  "counselor": true,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "苏州大学",
+    "post": "专职辅导员岗（男）",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "12",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "B",
+    "school": "苏州大学",
+    "post": "专职辅导员岗（女）",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "8",
+    "reason": "专业不限"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "我校在江苏省第八届大学生艺术展演中获特等奖 日前，江苏省第八届大学生艺术展演活动展评结果陆续揭晓。我校师生在艺术表演、艺术作品、艺术实践工作坊和高校美育改革创新优秀成果四大类展评中表现突出，获特等奖1项、一等奖9项、二等奖12项、三等奖17项，获奖数量和层次均创历届新高，其中特等奖项目将代表江苏省参加全国竞赛。备赛工作自2024年启动，学校统筹做好赛事组织、备赛保障、排练与创作指导等工作。依托校园文化活动遴选项目和参赛梯队，作品经专家多轮辅导、校内公演，以竞赛带动美育浸润行动落地。 2026-12-25",
+  "url": "http://xsy.jsut.edu.cn/2026/1225/c7796a221348/page.htm",
+  "source": "官网·江苏理工学院",
+  "school": "江苏理工学院",
+  "city": "常州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "江苏理工学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "东南大学药学院2026年招聘1名派遣制岗位人员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455798.html",
+  "source": "高校人才网-江苏",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-01-08",
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "相近专业「经济」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "行政助理 面议 江苏南京 硕士研究生",
+    "major": "基础医学,临床医学,口腔医学,公共卫生与预防医学,中医学,中西医结合,药学,中药学,特种医学,医学技术,护理学,管理科学与工程,工商管理,农林经济管理,公共管理",
+    "degree": "行政助理 面议 江苏南京 硕士研究生 基础医学,临床医学,口腔医学,公共卫生与预",
+    "count": "",
+    "reason": "相近专业「经济」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "东南大学成贤学院2026年12月公开招聘专任教师岗位公告",
+  "url": "http://cxxy.seu.edu.cn/2026/1225/c93a64071/page.htm",
+  "source": "官网·东南大学成贤学院",
+  "school": "东南大学成贤学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2027-01-23",
+  "schools": [
+   "东南大学成贤学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "备注/其他条件提到「金融」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "JS005 专任教师 从事相关学科专业领域的教学与科研工作，主讲：供应链网络规划与设计、供应链大数据理论与应用、供应链金融等相关课程"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "东南大学成贤学院",
+    "post": "专任教师",
+    "major": "供应链管理相关专业",
+    "degree": "硕士研究生及以上",
+    "count": "1.0",
+    "reason": "备注/其他条件提到「金融」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260657）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455579.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260658）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455580.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学类脑智能研究院2026年招聘1名博士后研究员",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455539.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-06-22",
+  "schools": [
+   "南京大学",
+   "常州大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260659）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455581.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学现代生物研究院2026年12月招聘助理公告（BW20261214）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455351.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2026-12-31",
+  "schools": [
+   "南京大学",
+   "南京工业大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学集成电路学院王志敏课题组2026年招聘1名特任研究员公告（SZYJ20260063）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455352.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-01-04",
+  "schools": [
+   "南京大学",
+   "东南大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "东南大学成贤学院2026年12月公开招聘专业技术岗位公告",
+  "url": "http://cxxy.seu.edu.cn/2026/1225/c93a64073/page.htm",
+  "source": "官网·东南大学成贤学院",
+  "school": "东南大学成贤学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2027-01-06",
+  "schools": [
+   "东南大学成贤学院"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "C",
+  "kind": "招聘公告",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "东南大学发展规划与学科建设处2026年招聘1名派遣制岗位人员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455528.html",
+  "source": "高校人才网-江苏",
+  "school": "东南大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": "2027-01-25",
+  "schools": [
+   "东南大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」"
+  ],
+  "roles": [
+   "专任教师",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "位置： 高校人才网 ＞ 高校招聘 ＞ 东南大学发展规划与学科建设处2026年招聘1名派遣制岗位人员公告 东南大学发展规划与学科建设处2026年招聘1名派遣制岗位人员公告 共计 1 个岗位，招 1 人 查看此公告的职位列表 分享 微信扫一扫 分享给你的朋友吧 收藏 公告热度 立即投递 查看此公告的职位列表 基本信息 发布",
+   "舶设计与制造专业人员岗招聘其他制造业专业岗招聘石油/天然气专业人员岗招聘印刷/包装专业人员岗招聘药品/医疗器械注册岗招聘金融产品岗招聘物业运营与管理岗招聘实习生/见习岗招聘山西招聘江苏招聘广东招聘云南招聘青海招聘澳门招聘沈阳招聘大连招聘镇江"
+  ],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "南京传媒学院2027年财务处岗位招聘公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455697.html",
+  "source": "高校人才网-江苏",
+  "school": "南京传媒学院",
+  "city": "南京",
+  "stype": "民办本科",
+  "deadline": "2027-01-10",
+  "schools": [
+   "南京传媒学院",
+   "中国矿业大学",
+   "南京工业大学"
+  ],
+  "pub_date": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "相近专业「工商管理」"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "财务处审核会计 面议 江苏南京 硕士研究生",
+    "major": "工商管理",
+    "degree": "财务处审核会计 面议 江苏南京 硕士研究生 工商管理 收藏 申请职位",
+    "count": "",
+    "reason": "相近专业「工商管理」"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "南京大学新闻传播学院2026年招聘1名特任助理研究员公告（YJ20260660）",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455433.html",
+  "source": "高校人才网-江苏",
+  "school": "南京大学",
+  "city": "南京",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "南京大学"
+  ],
+  "pub_date": null,
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」"
+  ],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "苏州大学2026年12月公开招聘8名科研助理公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455563.html",
+  "source": "高校人才网-江苏",
+  "school": "苏州大学",
+  "city": "苏州",
+  "stype": "公办本科",
+  "deadline": "2026-12-31",
+  "schools": [
+   "苏州大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "提到相近专业「经济学」",
+   "附件未能自动解析：苏州大学科研助理招聘岗位表 .xlsx：下载失败（FetchError: HTTP 404）"
+  ],
+  "roles": [
+   "专任教师",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": true
+ },
+ {
+  "title": "徐州医科大学2027年公开招聘专职辅导员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455355.html",
+  "source": "高校人才网-江苏",
+  "school": "徐州医科大学",
+  "city": "徐州",
+  "stype": "公办本科",
+  "deadline": "2026-12-29",
+  "schools": [
+   "徐州医科大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "B",
+  "kind": "招聘公告",
+  "reasons": [
+   "专业不限"
+  ],
+  "roles": [
+   "专任教师",
+   "辅导员",
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": true,
+  "snippets": [
+   "位置： 高校人才网 ＞ 高校招聘 ＞ 徐州医科大学2027年公开招聘专职辅导员公告 徐州医科大学2027年公开招聘专职辅导员公告 全部有编 共计 4 个岗位，招 12 人 查看此公告的职位列表 全部有编 分享 微信扫一扫 分享给你的朋友吧 收藏 公告热度 立即投递 查看此公告的职位列表 基本信息 发布时间：2026-1"
+  ],
+  "rows": [
+   {
+    "tier": "B",
+    "school": "",
+    "post": "专职辅导员1 面议 江苏徐州 博士研究生",
+    "major": "专业不限",
+    "degree": "专职辅导员1 面议 江苏徐州 博士研究生 专业不限 收藏 申请职位",
+    "count": "",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "C",
+    "school": "",
+    "post": "心理辅导员 面议 江苏徐州 硕士研究生",
+    "major": "教育学,心理学,临床医学",
+    "degree": "心理辅导员 面议 江苏徐州 硕士研究生 教育学,心理学,临床医学 收藏 申请职位",
+    "count": "",
+    "reason": ""
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "专职辅导员2 面议 江苏徐州 硕士研究生",
+    "major": "专业不限",
+    "degree": "专职辅导员2 面议 江苏徐州 硕士研究生 专业不限 收藏 申请职位",
+    "count": "",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "B",
+    "school": "",
+    "post": "专职辅导员3 面议 江苏徐州 硕士研究生",
+    "major": "专业不限",
+    "degree": "专职辅导员3 面议 江苏徐州 硕士研究生 专业不限 收藏 申请职位",
+    "count": "",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "C",
+    "school": "徐州医科大学",
+    "post": "专职辅导员",
+    "major": "不限",
+    "degree": "博士研究生 具有相应学位",
+    "count": "2",
+    "reason": ""
+   },
+   {
+    "tier": "C",
+    "school": "徐州医科大学",
+    "post": "心理辅导员",
+    "major": "心理学，应用心理，应用心理学，基础心理学，发展与教育心理学，心理健康教育，精神病与精神卫生学。",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "2",
+    "reason": ""
+   },
+   {
+    "tier": "B",
+    "school": "徐州医科大学",
+    "post": "专职辅导员",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "4",
+    "reason": "专业不限"
+   },
+   {
+    "tier": "B",
+    "school": "徐州医科大学",
+    "post": "专职辅导员",
+    "major": "不限",
+    "degree": "硕士研究生及以上 具有相应学位",
+    "count": "4",
+    "reason": "专业不限"
+   }
+  ],
+  "needs_manual": false
+ },
+ {
+  "title": "江苏大学附属医院2027年公开招聘53名编外工作人员公告",
+  "url": "https://www.gaoxiaojob.com/announcement/detail/455628.html",
+  "source": "高校人才网-江苏",
+  "school": "江苏大学",
+  "city": "镇江",
+  "stype": "公办本科",
+  "deadline": "2027-01-04",
+  "schools": [
+   "江苏大学",
+   "江南大学"
+  ],
+  "pub_date": "2026-12-24",
+  "first_seen": "2026-12-26",
+  "tier": "A",
+  "kind": "招聘公告",
+  "reasons": [
+   "正文提到「金融」",
+   "附件未能自动解析：江苏大学附属医院 2027 年公开招聘编外工作人员岗位表 .：下载失败（FetchError: HTTP 403）"
+  ],
+  "roles": [
+   "行政管理",
+   "实验实训"
+  ],
+  "counselor": false,
+  "snippets": [
+   "工培训岗招聘文物保护与考古岗招聘视觉/交互设计岗招聘自动化/电气工程师专业人员岗招聘生物工程/生物制药专业人员岗招聘其他金融岗招聘建筑规划设计与市政建设岗招聘工程管理与质量安防岗招聘进出口贸易岗招聘重庆招聘四川招聘贵州招聘新疆招聘香港招聘徐"
+  ],
   "rows": [],
   "needs_manual": true
  }
