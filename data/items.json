@@ -33575,5 +33575,75 @@
   ],
   "rows": [],
   "needs_manual": true
+ },
+ {
+  "title": "常州工学院2026年公开招聘工作人员拟参加体检公告",
+  "url": "https://rsc.czu.cn/2026/1226/c9343a181979/page.htm",
+  "source": "官网·常州工学院",
+  "school": "常州工学院",
+  "city": "常州",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "常州工学院"
+  ],
+  "pub_date": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "行政管理"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "连云港师范学院2026年长期公开招聘高层次人才面试成绩及入围体检人员名单",
+  "url": "https://lygsf.edu.cn/2026/1226/c1151a43822/page.htm",
+  "source": "官网·连云港师范学院",
+  "school": "连云港师范学院",
+  "city": "连云港",
+  "stype": "公办本科",
+  "deadline": null,
+  "schools": [
+   "连云港师范学院"
+  ],
+  "pub_date": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [
+   "专任教师"
+  ],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
+ },
+ {
+  "title": "关于公布2026年公开招聘合同制专业技术人员拟进入面试人员名单的通知",
+  "url": "https://rsc.jscj.edu.cn/2026/1226/c1968a89397/page.htm",
+  "source": "官网·江苏财经职业技术学院",
+  "school": "江苏财经职业技术学院",
+  "city": "淮安",
+  "stype": "公办专科",
+  "deadline": null,
+  "schools": [
+   "江苏财经职业技术学院"
+  ],
+  "pub_date": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "tier": "P",
+  "kind": "招聘进展",
+  "reasons": [],
+  "roles": [],
+  "counselor": false,
+  "snippets": [],
+  "rows": [],
+  "needs_manual": false
  }
 ]
